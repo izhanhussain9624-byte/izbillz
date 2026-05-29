@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        window.onerror = function(msg) { console.log("ONERROR: " + msg); };
+    </script>
+    <script src="./lib/react.min.js"></script>
+    <script>
+        console.log("BEFORE DOM - React type:", typeof window.React);
+    </script>
+    <script src="./lib/react-dom.min.js"></script>
+    <script>
+        console.log("AFTER DOM - React type:", typeof window.React);
+    </script>
+</head>
+<body></body>
+</html>

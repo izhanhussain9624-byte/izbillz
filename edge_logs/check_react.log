@@ -1,0 +1,22 @@
+[22072:23064:0526/132729.325:WARNING:chrome\browser\extensions\activity_log\activity_log_policy.cc:71] Scheduling init
+[22072:23064:0526/132729.325:WARNING:chrome\browser\extensions\activity_log\activity_log_policy.cc:71] Scheduling init
+[20692:14352:0526/132729.467:ERROR:ui\gl\direct_composition_support.cc:243] GetGpuDriverOverlayInfo: Failed to retrieve video device
+[20692:14352:0526/132729.469:VERBOSE1:components\viz\service\main\viz_main_impl.cc:87] VizNullHypothesis is disabled (not a warning)
+[28892:17080:0526/132729.603:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[22072:23064:0526/132729.608:WARNING:chrome\browser\extensions\external_registry_loader_win.cc:283] Error observing HKLM: 5
+[28312:21380:0526/132729.832:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[21420:14196:0526/132729.857:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[2220:10052:0526/132730.036:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[20308:22028:0526/132730.036:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[10504:7728:0526/132730.100:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[5384:19068:0526/132730.113:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[27436:12688:0526/132730.166:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[20184:23024:0526/132730.177:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[8872:19136:0526/132730.185:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[19304:18100:0526/132730.257:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[27484:28216:0526/132730.258:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[23740:10292:0526/132730.360:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[22072:23064:0526/132730.418:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+[932:22624:0526/132730.503:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 8
+[22072:23064:0526/132730.614:INFO:CONSOLE:9] "BEFORE DOM - React type: object", source: file:///D:/bill%20creator/check_react.html (9)
+[22072:23064:0526/132730.632:INFO:CONSOLE:13] "AFTER DOM - React type: object", source: file:///D:/bill%20creator/check_react.html (13)

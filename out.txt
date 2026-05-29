@@ -1,0 +1,3 @@
+powershell -Command "Get-Content '%~f0' -Raw; Write-Host 'Done'" > out.txt
+
+Done

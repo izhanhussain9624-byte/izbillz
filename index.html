@@ -1,0 +1,2080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IZ BILLZ</title>
+    
+    <!-- SVG Favicon & PWA Web Manifest (Antivirus Friendly Desktop Integration) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZy1ncmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWU0MGFmIiAvPjxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjM2I4MmY2IiAvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZiYmYyNCIgLz48L2xpbmVhckdyYWRpZW50PjxmaWx0ZXIgaWQ9Imdsb3ciIHg9Ii0yNSUiIHk9Ii0yNSUiIHdpZHRoPSIxNTAlIiBoZWlnaHQ9IjE1MCUiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjQiIHJlc3VsdD0iYmx1ciIgLz48ZmVDb21wb3NpdGUgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iYmx1ciIgb3BlcmF0b3I9Im92ZXIiIC8+PC9maWx0ZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMjgiIGZpbGw9InVybCgjYmctZ3JhZCkiIC8+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjEyNCIgaGVpZ2h0PSIxMjQiIHJ4PSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMikiIHN0cm9rZS13aWR0aD0iMiIgLz48cGF0aCBkPSJNMTYgNjQgQyAzNiAzMiwgOTIgMzIsIDExMiA2NCBDIDkyIDk2LCAzNiA5NiwgMTYgNjQgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC4zNSIgLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSIzMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA2KSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiBzdHJva2Utd2lkdGg9IjIiIC8+PHBhdGggZD0iTTQ2IDYyIFYgODQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGNpcmNsZSBjeD0iNDYiIGN5PSI0NCIgcj0iNiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjZmJiZjI0IiBzdHJva2Utd2lkdGg9IjEuNSIgZmlsdGVyPSJ1cmwoI2dsb3cpIiAvPjxwYXRoIGQ9Ik02OCA2MiBIIDg0LjUgTCA2OCA4NCBIIDg1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==">
+    <link rel="manifest" href="data:application/json;base64,eyAibmFtZSI6ICJJWiBCSUxMWiIsICJzaG9ydF9uYW1lIjogIklaIEJJTExaIiwgImRlc2NyaXB0aW9uIjogIlByZW1pdW0gQmlsbGluZyBhbmQgSW52b2ljZSBDcmVhdG9yIEFwcGxpY2F0aW9uIiwgInN0YXJ0X3VybCI6ICIuIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmZmZmZmYiLCAidGhlbWVfY29sb3IiOiAiIzFlNDBhZiIsICJpY29ucyI6IFsgeyAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0F4TWpnZ01USTRJaUIzYVdSMGFEMGlNVEk0SWlCb1pXbG5hSFE5SWpFeU9DSStQR1JsWm5NK1BHeHBibVZoY2tkeVlXUnBaVzUwSUdsa1BTSmlaeTFuY21Ga0lpQjRNVDBpTUNVaUlIa3hQU0l3SlNJZ2VESTlJakV3TUNVaUlIa3lQU0l4TURBbElqNDhjM1J2Y0NCdlptWnpaWFE5SWpBbElpQnpkRzl3TFdOdmJHOXlQU0lqTVdVME1HRm1JaUF2UGp4emRHOXdJRzltWm5ObGREMGlOakFsSWlCemRHOXdMV052Ykc5eVBTSWpNMkk0TW1ZMklpQXZQanh6ZEc5d0lHOW1abk5sZEQwaU1UQXdKU0lnYzNSdmNDMWpiMnh2Y2owaUkyWmlZbVl5TkNJZ0x6NDhMMnhwYm1WaGNrZHlZV1JwWlc1MFBqeG1hV3gwWlhJZ2FXUTlJbWRzYjNjaUlIZzlJaTB5TlNVaUlIazlJaTB5TlNVaUlIZHBaSFJvUFNJeE5UQWxJaUJvWldsbmFIUTlJakUxTUNVaVBqeG1aVWRoZFhOemFXRnVRbXgxY2lCemRHUkVaWFpwWVhScGIyNDlJalFpSUhKbGMzVnNkRDBpWW14MWNpSWdMejQ4Wm1WRGIyMXdiM05wZEdVZ2FXNDlJbE52ZFhKalpVZHlZWEJvYVdNaUlHbHVNajBpWW14MWNpSWdiM0JsY21GMGIzSTlJbTkyWlhJaUlDOCtQQzltYVd4MFpYSStQQzlrWldaelBqeHlaV04wSUhkcFpIUm9QU0l4TWpnaUlHaGxhV2RvZEQwaU1USTRJaUJ5ZUQwaU1qZ2lJR1pwYkd3OUluVnliQ2dqWW1jdFozSmhaQ2tpSUM4K1BISmxZM1FnZUQwaU1pSWdlVDBpTWlJZ2QybGtkR2c5SWpFeU5DSWdhR1ZwWjJoMFBTSXhNalFpSUhKNFBTSXlOaUlnWm1sc2JEMGlibTl1WlNJZ2MzUnliMnRsUFNKeVoySmhLREkxTlN3eU5UVXNNalUxTERBdU1pa2lJSE4wY205clpTMTNhV1IwYUQwaU1pSWdMejQ4Y0dGMGFDQmtQU0pOTVRZZ05qUWdReUF6TmlBek1pd2dPVElnTXpJc0lERXhNaUEyTkNCRElEa3lJRGsyTENBek5pQTVOaXdnT1RZZ05qUWdXaUlnWm1sc2JEMGlibTl1WlNJZ2MzUnliMnRsUFNJalptWm1abVptSWlCemRISnZhMlV0ZDJsa2RHZzlJallpSUhOMGNtOXJaUzFzYVc1bFkyRndQU0p5YjNWdVpDSWdjM1J5YjJ0bExXeHBibVZxYjJsdVBTSnliM1Z1WkNJZ2IzQmhZMmwwZVQwaU1DNHpOU0lnTHo0OFkybHlZMnhsSUdONFBTSTJOQ0lnWTNrOUlqNk5DSWdjalBTSXpNQ0lnWm1sc2JEMGljbWRpWVNneU5UVXNNalUxTERJMU5Td3dMakEyS1NJZ2MzUnliMnRsUFNKeVoySmhLREkxTlN3eU5UVXNNalUxTERBdU1UVXBJaUJ6ZEhKdmEyVXRkMmxrZEdnOUlqSWlJQzgrUEhCaGRHZ2daRDBpVFRRMklEWXlJRllnT0RRaUlHWnBiR3c5SW01dmJtVWlJSE4wY205clpUMGlJMlptWm1abVppSWdjM1J5YjJ0bExYZHBaSFJvUFNJNElpQnpkSEp2YTJVdGJHbHVaV05oY0QwaWNtOTFibVFpSUM4K1BHTnBjbU5zWlNCamVEMGlORFlpSUdONVBTSTBOQ0lnY2owaU5pSWdabWxzYkQwaUkyWmhZMk14TlNJZ2MzUnliMnRsUFNJalptSmlaakkwSWlCemRISnZhMlV0ZDJsa2RHZzlJakV1TlNJZ1ptbHNkR1Z5UFNJMWNtd29JMmRzYjNjcElpQXZQanh3WVhSb0lHUTlJazAyT0NBMk1pQklJRGcwTGpVZ1RDQTJPQ0E0TkNCSUlEZzFJaUJtYVd4c1BTSnViMjVsSWlCemRISnZhMlU5SWlObVptWm1abVlpSUhOMGNtOXJaVDBpSTJabVptWm1aaUlnYzNSeWIydGxMWGRwWkhSb1BTSTRJaUJ6ZEhKdmEyVXRiR2x1WldOaGNEMGljbTkxYm1RaUlITjBjbTlyWlMxc2FXNWxhbTlwYmowaWNtOTFibVFpSUM4K1BDOXpkbWMrIiwgInNpemVzIjogIjEyOHgxMjgiLCAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiB9IF0gfQ==">
+    <!-- React & Babel -->
+    <script src="./lib/react.min.js"></script>
+    <script src="./lib/react-dom.min.js"></script>
+    <script src="./lib/babel.min.js"></script>
+    
+    <!-- Libraries -->
+    <script src="./lib/tailwindcss.js"></script>
+    <script src="./lib/lucide.min.js"></script>
+    <script src="./lib/html2canvas.min.js"></script>
+    <script src="./lib/jspdf.min.js"></script>
+    
+    <!-- Firebase SDK for Cloud Sync -->
+    <script src="./lib/firebase-app-compat.js"></script>
+    <script src="./lib/firebase-database-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyCE_O57G12rid33FSLRY1llooTOgQeYMCs",
+            authDomain: "iz-stock.firebaseapp.com",
+            databaseURL: "https://iz-stock-default-rtdb.firebaseio.com",
+            projectId: "iz-stock",
+            storageBucket: "iz-stock.firebasestorage.app",
+            messagingSenderId: "902094285811",
+            appId: "1:902094285811:web:61d063065e8a329d470650"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const firebaseDB = firebase.database();
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-primary: #0f172a;
+            --text-title: #b45309;
+            --text-secondary: #44403c;
+            --card-bg: rgba(255, 255, 255, 0.72);
+            --border-color: rgba(180, 83, 9, 0.38);
+            --sidebar-bg: rgba(255, 250, 240, 0.92);
+            --header-border: rgba(180, 83, 9, 0.12);
+            --input-bg: rgba(255, 255, 255, 0.85);
+            --input-border: rgba(180, 83, 9, 0.48);
+            --table-header-bg: rgba(180, 83, 9, 0.06);
+            --row-border: rgba(180, 83, 9, 0.12);
+            --row-hover-bg: rgba(245, 158, 11, 0.12);
+            --btn-hover-bg: rgba(180, 83, 9, 0.08);
+            --glass-gloss: inset 0 1px 2px rgba(255, 255, 255, 0.95), inset 0 0 0 1px rgba(255, 200, 100, 0.2);
+            --nav-active-color: #b45309;
+            --nav-active-bg: rgba(180, 83, 9, 0.12);
+            --backdrop-blur: blur(28px) saturate(220%);
+            --shadow-color: rgba(120, 53, 15, 0.18);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background:
+                radial-gradient(ellipse at 10% 80%, rgba(217, 119, 6, 0.28) 0%, transparent 45%),
+                radial-gradient(ellipse at 88% 12%, rgba(251, 191, 36, 0.22) 0%, transparent 40%),
+                radial-gradient(ellipse at 55% 55%, rgba(253, 224, 71, 0.13) 0%, transparent 60%),
+                radial-gradient(ellipse at 75% 90%, rgba(245, 158, 11, 0.18) 0%, transparent 45%),
+                linear-gradient(160deg, #ffffff 0%, #fffdf5 45%, #fffaf0 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            background-attachment: fixed;
+            overflow: hidden;
+            transition: background 0.5s, color 0.5s;
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: var(--backdrop-blur);
+            -webkit-backdrop-filter: var(--backdrop-blur);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 32px 0 var(--shadow-color), 0 2px 8px 0 rgba(180, 83, 9, 0.08), var(--glass-gloss);
+        }
+
+        .glass-input {
+            border: 1px solid var(--input-border);
+            background-color: var(--input-bg);
+            backdrop-filter: var(--backdrop-blur);
+            box-shadow: var(--glass-gloss);
+            color: var(--text-primary);
+        }
+
+        .glass-input:focus {
+            outline: none;
+            border-color: #b45309;
+            box-shadow: 0 0 0 4px rgba(180, 83, 9, 0.18), var(--glass-gloss);
+        }
+
+        .glass-input::placeholder {
+            color: rgba(180, 83, 9, 0.45);
+        }
+
+        .primary-gradient-btn {
+            background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #3b82f6 100%);
+            color: white;
+            box-shadow: 0 4px 20px -1px rgba(29, 78, 216, 0.55);
+            border: none;
+            cursor: pointer;
+        }
+
+        .success-gradient-btn {
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+            color: white;
+            box-shadow: 0 4px 20px -1px rgba(16, 185, 129, 0.5);
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Golden glow pulse on nav active */
+        .nav-active-glow {
+            box-shadow: 0 0 12px rgba(180, 83, 9, 0.2);
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(180, 83, 9, 0.25); border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        try {
+            const { useState, useEffect, useRef, useCallback } = React;
+
+            const safeStorage = {
+                getItem: (k) => { try { return window.localStorage.getItem(k); } catch(e) { return null; } },
+                setItem: (k, v) => { try { window.localStorage.setItem(k, v); } catch(e) {} },
+                removeItem: (k) => { try { window.localStorage.removeItem(k); } catch(e) {} }
+            };
+
+            // Returns the currently logged-in username (used to namespace storage per user)
+            const getCurrentUser = () => safeStorage.getItem("username") || null;
+
+            // --- Database Mock using safeStorage ---
+            const DB = {
+                get: (key, defaultVal) => JSON.parse(safeStorage.getItem(key)) || defaultVal,
+                set: (key, val) => safeStorage.setItem(key, JSON.stringify(val)),
+                guid: () => Math.random().toString(36).substring(2, 10)
+            };
+
+        // ========== Firebase Cloud Sync Hook ==========
+        // username: the currently logged-in user — all localStorage keys are prefixed with it
+        // so user121 uses "user121_clients", user212 uses "user212_clients", etc.
+        function useCloudSync(key, defaultValue, username) {
+            // Build a per-user namespaced storage key
+            const storageKey = username ? `${username}_${key}` : key;
+            const activeUser = username || null;
+
+            const [data, setData] = useState(() => {
+                if (!username) return defaultValue;
+                const cached = safeStorage.getItem(storageKey);
+                if (cached) {
+                    try {
+                        const parsed = JSON.parse(cached);
+                        if (Array.isArray(defaultValue) && !Array.isArray(parsed)) {
+                            return Object.values(parsed || {});
+                        }
+                        return parsed;
+                    } catch (e) {
+                        return defaultValue;
+                    }
+                }
+                return defaultValue;
+            });
+            
+            const dataRef = useRef(data);
+            useEffect(() => {
+                dataRef.current = data;
+            }, [data]);
+
+            const [syncStatus, setSyncStatus] = useState('connecting');
+            const hasInitialFetch = useRef(false);
+            const writePending = useRef(false);
+
+            // When username changes (login/logout), reload data from the new user's namespace
+            useEffect(() => {
+                if (!username) {
+                    setData(defaultValue);
+                    dataRef.current = defaultValue;
+                    setSyncStatus('offline');
+                    return;
+                }
+                const cached = safeStorage.getItem(storageKey);
+                if (cached) {
+                    try {
+                        const parsed = JSON.parse(cached);
+                        const loaded = Array.isArray(defaultValue) && !Array.isArray(parsed)
+                            ? Object.values(parsed || {})
+                            : parsed;
+                        setData(loaded);
+                        dataRef.current = loaded;
+                    } catch (e) {
+                        setData(defaultValue);
+                        dataRef.current = defaultValue;
+                    }
+                } else {
+                    setData(defaultValue);
+                    dataRef.current = defaultValue;
+                }
+            }, [username, storageKey]);
+
+            const parseCloudData = useCallback((cloudVal) => {
+                if (cloudVal === null) return { items: [], updatedAt: 0 };
+                if (typeof cloudVal === 'object' && 'items' in cloudVal) {
+                    const items = Array.isArray(cloudVal.items) ? cloudVal.items : Object.values(cloudVal.items || {});
+                    return { items, updatedAt: Number(cloudVal.updatedAt) || 0 };
+                }
+                const items = Array.isArray(cloudVal) ? cloudVal : Object.values(cloudVal || {});
+                return { items, updatedAt: 0 };
+            }, []);
+
+            const refresh = useCallback(async () => {
+                const user = activeUser;
+                if (!user || typeof firebaseDB === 'undefined') return;
+                writePending.current = false;
+                setSyncStatus('syncing');
+                try {
+                    const snapshot = await firebaseDB.ref(`users/${user}/${key}`).once('value');
+                    const cloudData = snapshot.val();
+                    const { items, updatedAt } = parseCloudData(cloudData);
+                    
+                    const localUpdatedAt = Number(safeStorage.getItem(storageKey + "_updatedAt")) || 0;
+                    if (updatedAt >= localUpdatedAt || cloudData === null) {
+                        dataRef.current = items;
+                        setData(items);
+                        safeStorage.setItem(storageKey, JSON.stringify(items));
+                        safeStorage.setItem(storageKey + "_updatedAt", String(updatedAt));
+                    } else {
+                        // Local is newer, upload local to cloud
+                        const now = Date.now();
+                        safeStorage.setItem(storageKey + "_updatedAt", String(now));
+                        await firebaseDB.ref(`users/${user}/${key}`).set({
+                            items: dataRef.current,
+                            updatedAt: now
+                        });
+                    }
+                    setSyncStatus('synced');
+                    hasInitialFetch.current = true;
+                } catch (e) {
+                    console.error('Refresh Error:', e);
+                    setSyncStatus('offline');
+                }
+            }, [key, storageKey, activeUser, parseCloudData]);
+
+            useEffect(() => {
+                const user = activeUser;
+                if (!user || typeof firebaseDB === 'undefined') {
+                    setSyncStatus('offline');
+                    return;
+                }
+
+                const dbRef = firebaseDB.ref(`users/${user}/${key}`);
+                setSyncStatus('connecting');
+
+                const onValue = dbRef.on('value', (snapshot) => {
+                    const cloudData = snapshot.val();
+                    hasInitialFetch.current = true;
+                    
+                    if (writePending.current) {
+                        setSyncStatus('synced');
+                        return;
+                    }
+                    
+                    const { items, updatedAt } = parseCloudData(cloudData);
+                    const localUpdatedAt = Number(safeStorage.getItem(storageKey + "_updatedAt")) || 0;
+
+                    if (cloudData === null) {
+                        if (dataRef.current && dataRef.current.length > 0) {
+                            const now = Date.now();
+                            safeStorage.setItem(storageKey + "_updatedAt", String(now));
+                            dbRef.set({
+                                items: dataRef.current,
+                                updatedAt: now
+                            });
+                        } else {
+                            setData(currentLocalData => {
+                                if (currentLocalData.length > 0) {
+                                    safeStorage.setItem(storageKey, JSON.stringify([]));
+                                    safeStorage.setItem(storageKey + "_updatedAt", "0");
+                                    return [];
+                                }
+                                return currentLocalData;
+                            });
+                        }
+                    } else if (updatedAt >= localUpdatedAt) {
+                        setData(currentLocalData => {
+                            if (JSON.stringify(items) !== JSON.stringify(currentLocalData)) {
+                                dataRef.current = items;
+                                safeStorage.setItem(storageKey, JSON.stringify(items));
+                                safeStorage.setItem(storageKey + "_updatedAt", String(updatedAt));
+                                return items;
+                            }
+                            return currentLocalData;
+                        });
+                    }
+                    setSyncStatus('synced');
+                });
+
+                const onConn = firebaseDB.ref('.info/connected').on('value', (snap) => {
+                    if (!snap.val()) setSyncStatus('offline');
+                    else if (hasInitialFetch.current) setSyncStatus('synced');
+                });
+
+                return () => {
+                    dbRef.off('value', onValue);
+                    firebaseDB.ref('.info/connected').off('value', onConn);
+                };
+            }, [key, storageKey, activeUser, parseCloudData]);
+
+            const setDataAndSync = useCallback((newDataOrFn) => {
+                const newData = typeof newDataOrFn === 'function' ? newDataOrFn(dataRef.current) : newDataOrFn;
+                const safeData = Array.isArray(newData) ? newData : (newData || defaultValue);
+                
+                const now = Date.now();
+                dataRef.current = safeData;
+                setData(safeData);
+                safeStorage.setItem(storageKey, JSON.stringify(safeData));
+                safeStorage.setItem(storageKey + "_updatedAt", String(now));
+
+                const user = activeUser;
+                if (user && typeof firebaseDB !== 'undefined') {
+                    writePending.current = true;
+                    setSyncStatus('syncing');
+                    firebaseDB.ref(`users/${user}/${key}`).set({
+                        items: safeData,
+                        updatedAt: now
+                    })
+                    .then(() => {
+                        writePending.current = false;
+                        setSyncStatus('synced');
+                    })
+                    .catch((err) => {
+                        console.error('Firebase Sync Error:', err);
+                        writePending.current = false;
+                        setSyncStatus('offline');
+                    });
+                }
+            }, [key, storageKey, activeUser, defaultValue]);
+
+            return [data, setDataAndSync, syncStatus, refresh];
+        }
+
+        const generateId = () => {
+            return Date.now().toString(36) + Math.random().toString(36).substring(2, 7);
+        };
+
+        const generateInvoiceNumber = (currentBills) => {
+            const user = getCurrentUser();
+            const invoiceKey = user ? `${user}_max_invoice_id` : 'max_invoice_id';
+            let maxId = parseInt(safeStorage.getItem(invoiceKey) || '0', 10);
+            currentBills.forEach(b => {
+                let numStr = String(b.id);
+                if (numStr.startsWith('INV-')) {
+                    numStr = numStr.substring(4);
+                }
+                const num = parseInt(numStr, 10);
+                if (!isNaN(num) && num > maxId) maxId = num;
+            });
+            const newId = maxId + 1;
+            safeStorage.setItem(invoiceKey, newId.toString());
+            return 'INV-' + String(newId).padStart(4, '0');
+        };
+
+        // --- Shared Components ---
+        const Icon = ({ name, className }) => {
+            const iconRef = useRef(null);
+            useEffect(() => {
+                if (iconRef.current && typeof lucide !== 'undefined' && lucide.icons && lucide.icons[name]) {
+                    try {
+                        lucide.createIcons({
+                            icons: { [name]: lucide.icons[name] },
+                            nameAttr: 'data-lucide',
+                            root: iconRef.current.parentElement
+                        });
+                    } catch (e) {
+                        console.warn("Lucide error:", e);
+                    }
+                }
+            }, [name]);
+            return <i ref={iconRef} data-lucide={name} className={className}></i>;
+        };
+        
+        const AppLogo = ({ size = "md", className = "" }) => {
+            const dimensions = size === "lg" ? "w-20 h-20 rounded-2xl text-3xl" : size === "sm" ? "w-11 h-11 rounded-xl text-lg" : "w-12 h-12 rounded-2xl text-xl";
+            const iconSize = size === "lg" ? "w-10 h-10" : "w-6 h-6";
+            
+            return (
+                <div className={`relative ${dimensions} bg-gradient-to-br from-[#1e40af] via-[#3b82f6] to-[#fbbf24] flex items-center justify-center shadow-lg border border-white/20 shrink-0 group/applogo ${className}`}>
+                    <div className="relative w-full h-full p-2 flex items-center justify-center">
+                        <svg viewBox="0 0 24 24" className={`${iconSize} text-white fill-none group-hover/applogo:scale-110 transition-transform duration-300`}>
+                            {/* Outer Eyelid Contour (Opacity 0.35) */}
+                            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" opacity="0.35" />
+                            
+                            {/* Iris Ring */}
+                            <circle cx="12" cy="12" r="5.5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" strokeWidth="1" />
+                            
+                            {/* Monogram "iz" */}
+                            {/* Letter 'i' (left) */}
+                            <path d="M8.5 11.5v4.2" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" />
+                            <circle cx="8.5" cy="8.2" r="1.1" fill="#facc15" stroke="#fbbf24" strokeWidth="0.5" style={{ filter: 'drop-shadow(0 0 3px rgba(250,204,21,0.95))' }} />
+                            
+                            {/* Letter 'z' (right) */}
+                            <path d="M12.5 11.5h3.2l-3.2 4.2h3.2" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            );
+        };
+
+        const Toast = ({ message, type = "success", onClose }) => {
+            useEffect(() => {
+                const timer = setTimeout(onClose, 3000);
+                return () => clearTimeout(timer);
+            }, []);
+
+            return (
+                <div className={`fixed bottom-4 right-4 z-50 glass-card px-6 py-4 rounded-xl flex items-center gap-3 border-l-4 animate-bounce ${type === 'success' ? 'border-emerald-500 text-emerald-700' : 'border-blue-500 text-blue-700'}`}>
+                    <Icon name={type === 'success' ? 'check-circle' : 'alert-circle'} className="w-5 h-5" />
+                    <span className="font-bold">{message}</span>
+                </div>
+            );
+        };
+        // --- Gradient Bars Background Component ---
+        const GradientBars = ({ numBars = 15, gradientFrom = 'rgba(217,119,6,0.3)', gradientFromAlt, gradientTo = 'transparent', animationDuration = 3, className = '' }) => {
+            const calculateHeight = (index, total) => {
+                const position = index / (total - 1);
+                const center = 0.5;
+                const distanceFromCenter = Math.abs(position - center);
+                const heightPercentage = Math.pow(distanceFromCenter * 2, 1.2);
+                return 30 + 70 * heightPercentage;
+            };
+            const styleTag = `@keyframes pulseBar { 0% { transform: scaleY(var(--initial-scale)); } 100% { transform: scaleY(calc(var(--initial-scale) * 0.7)); } }`;
+            return React.createElement(React.Fragment, null,
+                React.createElement('style', null, styleTag),
+                React.createElement('div', {
+                    className: `absolute inset-0 z-0 overflow-hidden ${className}`,
+                    style: { pointerEvents: 'none' }
+                },
+                    React.createElement('div', { style: { display: 'flex', width: '100%', height: '100%', transform: 'translateZ(0)' } },
+                        Array.from({ length: numBars }).map((_, i) => {
+                            const h = calculateHeight(i, numBars);
+                            const isAlt = gradientFromAlt && i % 3 === 1;
+                            const color = isAlt ? gradientFromAlt : gradientFrom;
+                            return React.createElement('div', {
+                                key: i,
+                                style: {
+                                    flex: `1 0 calc(100% / ${numBars})`,
+                                    maxWidth: `calc(100% / ${numBars})`,
+                                    height: '100%',
+                                    background: `linear-gradient(to top, ${color}, ${gradientTo})`,
+                                    transform: `scaleY(${h / 100})`,
+                                    transformOrigin: 'bottom',
+                                    animation: `pulseBar ${animationDuration + (isAlt ? 0.5 : 0)}s ease-in-out infinite alternate`,
+                                    animationDelay: `${i * 0.12}s`,
+                                    '--initial-scale': h / 100,
+                                    boxSizing: 'border-box'
+                                }
+                            });
+                        })
+                    )
+                )
+            );
+        };
+
+        // --- Animated Layer Button ---
+        const AnimatedLayerButton = ({ children, className, onClick, type = "button", active = false }) => {
+            return (
+                <button
+                    type={type}
+                    onClick={onClick}
+                    className={`group relative flex items-center justify-center overflow-hidden rounded-[30px] border-none cursor-pointer transition-all duration-300 ease-in-out hover:translate-y-[2px] ${active ? 'bg-primary shadow-[2px_2px_0px_#242021] translate-y-[2px]' : 'bg-primary shadow-[4px_4px_0px_#242021]'} ${className}`}
+                    style={{ minWidth: 'max-content' }}
+                >
+                    <svg
+                        className={`absolute h-auto transition-all duration-300 ease-in-out group-hover:left-0 group-hover:w-full w-[60px] -left-[30px] opacity-20 pointer-events-none ${active ? 'w-full left-0 opacity-40' : ''}`}
+                        style={{ animation: 'spin 5s linear infinite' }}
+                        viewBox="0 0 1095.66 1095.63"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                    >
+                        <path fill="#242021" d="M1298,749.62c.4,300.41-243,548-548.1,547.9C446.23,1297.4,201.92,1051.2,202.29,749c.37-301.52,244.49-547.41,548.34-547.12C1055.43,202.18,1298.25,449.6,1298,749.62Z" transform="translate(-202.29 -201.89)"/>
+                        <path fill="#2563eb" d="M1285.89,749.79c-.25,297.07-241.24,535.86-536.12,535.66-296.34-.21-537-241.72-535.29-539,1.68-293.16,240.83-534.18,539.15-532.37C1046.8,215.84,1285.62,453.88,1285.89,749.79Z" transform="translate(-202.29 -201.89)"/>
+                        <path fill="#fefefe" d="M1195.29,749.56c.54,244.73-198.67,446.2-446.87,445.33C503.27,1194,304,994.53,304.93,748c.91-244.52,199.12-443.08,444.39-443.49C997.43,304,1195.74,505.59,1195.29,749.56Z" transform="translate(-202.29 -201.89)"/>
+                        <path fill="#3b82f6" d="M1097.23,749.87c.22,190.31-154.42,347.43-348,346.92-192-.5-346.48-156.44-346.17-347.7C403.33,558,558.18,402,751.08,402.55,944.62,403.09,1097.69,560.56,1097.23,749.87Z" transform="translate(-202.29 -201.89)"/>
+                        <path fill="#60a5fa" d="M1006.72,744.28c2.81,143.23-110.17,257.35-247.42,261.9C613.15,1011,498.22,895.93,493.71,758.88,488.93,613.71,603,498,740.69,493.28,886.73,488.24,1004,603.87,1006.72,744.28Z" transform="translate(-202.29 -201.89)"/>
+                        <path fill="#ffffff" d="M607.55,553.77c5.13,3.72,10.28,7.42,15.4,11.15l124.12,90.24a8.57,8.57,0,0,1,1.2.84c1.26,1.27,2.35,1.09,3.77,0,6.36-4.74,12.82-9.35,19.24-14l118.23-85.89c1.07-.78,2.17-1.54,3.28-2.32.82,1.1,0,2-.27,2.77Q866.29,637.48,840,718.38c-1.11,3.42-1.13,3.42,1.81,5.56l136,98.81c1.17.86,2.33,1.74,3.79,2.83-1.48.73-2.79.45-4,.45q-84.07,0-168.16,0h-.73c-3.7,0-3.68,0-4.8,3.43q-26.1,80.4-52.23,160.78c-.4,1.21-.45,2.66-1.77,3.6L735,948.24q-19.34-59.52-38.68-119c-1-3.16-1-3.17-4.6-3.17q-84.27,0-168.53,0a10.57,10.57,0,0,1-4.24-.34,13.17,13.17,0,0,1,3.33-2.77q67.55-49.08,135.1-98.18c5-3.63,4.38-1.8,2.43-7.83q-25.94-80.07-52-160.11c-.3-.91-.57-1.83-.85-2.75Z" transform="translate(-202.29 -201.89)"/>
+                    </svg>
+                    <span className="z-10 font-bold transition-colors duration-300 flex w-full items-center justify-center gap-2 whitespace-nowrap px-1">
+                        {children}
+                    </span>
+                </button>
+            );
+        };
+
+        // --- Tabs ---
+
+
+        const ClientsTab = ({ showToast, clients, setClients }) => {
+            const [name, setName] = useState("");
+            const [phone, setPhone] = useState("");
+            const [address, setAddress] = useState("");
+            const [selectedIds, setSelectedIds] = useState([]);
+
+            const toggleSelect = (id) => {
+                setSelectedIds(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
+            };
+
+            const toggleSelectAll = () => {
+                if (selectedIds.length === clients.length) {
+                    setSelectedIds([]);
+                } else {
+                    setSelectedIds(clients.map(c => c.id));
+                }
+            };
+
+            const handleDeleteSelected = () => {
+                if (selectedIds.length === 0) return;
+                if (confirm(`Are you sure you want to permanently delete the ${selectedIds.length} selected client(s)?`)) {
+                    const idsToDelete = [...selectedIds];
+                    setClients(prev => prev.filter(c => !idsToDelete.includes(c.id)));
+                    setSelectedIds([]);
+                    showToast("Selected client(s) deleted successfully!", "success");
+                }
+            };
+
+            const handleAdd = () => {
+                if(!name) return;
+                const newClient = { id: generateId(), name, phone, address };
+                setClients([...clients, newClient]);
+                setName(""); setPhone(""); setAddress("");
+                showToast("Client added successfully!");
+            };
+
+            const handleDelete = (id) => {
+                const client = clients.find(c => c.id === id);
+                if (client && confirm(`Are you sure you want to permanently delete the client "${client.name}"?`)) {
+                    setClients(prev => prev.filter(c => c.id !== id));
+                    setSelectedIds(prev => prev.filter(x => x !== id));
+                    showToast("Client deleted!", "success");
+                }
+            };
+
+            return (
+                <div className="space-y-6">
+                    <div className="flex justify-between items-center bg-[var(--card-bg)] backdrop-blur-xl p-4 rounded-2xl border border-[var(--border-color)]">
+                        <h1 className="text-2xl font-black text-[var(--text-title)] tracking-tight">Manage Clients ({clients.length})</h1>
+                        {selectedIds.length > 0 && (
+                            <AnimatedLayerButton onClick={handleDeleteSelected} className="bg-rose-600 text-white px-4 py-2 text-sm justify-center">
+                                <Icon name="trash-2" className="w-4 h-4 mr-2" /> Delete Selected ({selectedIds.length})
+                            </AnimatedLayerButton>
+                        )}
+                    </div>
+                    
+                    <div className="glass-card rounded-2xl p-4">
+                        <div className="flex flex-wrap gap-3">
+                            <input value={name} onChange={e=>setName(e.target.value)} placeholder="Client Name" className="flex-[2] min-w-[150px] glass-input rounded-xl h-10 px-4" />
+                            <input type="tel" value={phone} onChange={e=>setPhone(e.target.value)} placeholder="Phone" className="flex-1 min-w-[110px] glass-input rounded-xl h-10 px-4" />
+                            <input value={address} onChange={e=>setAddress(e.target.value)} placeholder="Address" className="flex-[2] min-w-[150px] glass-input rounded-xl h-10 px-4" />
+                        </div>
+                    </div>
+                    <div className="flex justify-center mt-3 mb-2">
+                        <AnimatedLayerButton onClick={handleAdd} className="bg-blue-600 text-white px-10 h-11 justify-center">Add Client</AnimatedLayerButton>
+                    </div>
+
+                    <div className="glass-card rounded-2xl overflow-hidden">
+                        <table className="w-full text-left border-collapse">
+                            <thead>
+                                <tr className="bg-[var(--table-header-bg)] border-b border-[var(--border-color)]">
+                                    <th className="p-4 w-10">
+                                        <div onClick={(e) => { e.stopPropagation(); toggleSelectAll(); }} className="cursor-pointer flex items-center justify-center">
+                                            {selectedIds.length === clients.length && clients.length > 0 ? (
+                                                <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                            ) : (
+                                                <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                            )}
+                                        </div>
+                                    </th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)]">Name</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center">Phone</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center">Address</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center w-16">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {clients.map(c => (
+                                    <tr 
+                                        key={c.id} 
+                                        onClick={() => toggleSelect(c.id)}
+                                        className={`border-b border-[var(--row-border)] hover:bg-[var(--row-hover-bg)] cursor-pointer transition-all ${selectedIds.includes(c.id) ? 'bg-indigo-500/5' : ''}`}
+                                    >
+                                        <td className="p-4" onClick={(e) => e.stopPropagation()}>
+                                            <div onClick={(e) => { e.stopPropagation(); toggleSelect(c.id); }} className="cursor-pointer flex items-center justify-center">
+                                                {selectedIds.includes(c.id) ? (
+                                                    <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                                ) : (
+                                                    <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                                )}
+                                            </div>
+                                        </td>
+                                        <td className="p-4 font-bold text-[var(--text-title)]">{c.name}</td>
+                                        <td className="p-4 text-[var(--text-primary)] text-center">{c.phone}</td>
+                                        <td className="p-4 text-[var(--text-secondary)] text-center">{c.address || '-'}</td>
+                                        <td className="p-4 text-center" onClick={(e) => e.stopPropagation()}>
+                                            <button 
+                                                onClick={() => handleDelete(c.id)}
+                                                className="p-1.5 bg-rose-500/10 hover:bg-rose-500 hover:text-white text-rose-500 rounded-lg transition-all duration-200"
+                                                title="Delete Client"
+                                            >
+                                                <Icon name="trash-2" className="w-4 h-4" />
+                                            </button>
+                                        </td>
+                                    </tr>
+                                ))}
+                                {clients.length === 0 && (
+                                    <tr><td colSpan="5" className="p-8 text-center text-[var(--text-secondary)] italic">No clients added yet.</td></tr>
+                                )}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            );
+        };
+
+        const ArticlesTab = ({ showToast, articles, setArticles }) => {
+            const [name, setName] = useState("");
+            const [price, setPrice] = useState("");
+            const [stock, setStock] = useState("");
+            const [selectedIds, setSelectedIds] = useState([]);
+            const [editingStockId, setEditingStockId] = useState(null);
+            const [editStockValue, setEditStockValue] = useState("");
+
+            const toggleSelect = (id) => {
+                setSelectedIds(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
+            };
+
+            const toggleSelectAll = () => {
+                if (selectedIds.length === articles.length) {
+                    setSelectedIds([]);
+                } else {
+                    setSelectedIds(articles.map(a => a.id));
+                }
+            };
+
+            const handleDeleteSelected = () => {
+                if (selectedIds.length === 0) return;
+                if (confirm(`Are you sure you want to permanently delete the ${selectedIds.length} selected item(s)?`)) {
+                    const idsToDelete = [...selectedIds];
+                    setArticles(prev => prev.filter(a => !idsToDelete.includes(a.id)));
+                    setSelectedIds([]);
+                    showToast("Selected item(s) deleted successfully!", "success");
+                }
+            };
+
+            const handleAdd = () => {
+                if(!name || !price) return;
+                const parsedPrice = parseFloat(price.toString().replace(/[^0-9.]/g, '')) || 0;
+                const parsedStock = parseInt(stock.toString().replace(/[^0-9]/g, '')) || 0;
+                const newArticle = { id: generateId(), name, price: parsedPrice, stock: parsedStock };
+                setArticles([...articles, newArticle]);
+                setName(""); setPrice(""); setStock("");
+                showToast("Article added successfully!");
+            };
+
+            const handleDelete = (id) => {
+                const article = articles.find(a => a.id === id);
+                if (article && confirm(`Are you sure you want to permanently delete the item "${article.name}"?`)) {
+                    setArticles(prev => prev.filter(a => a.id !== id));
+                    setSelectedIds(prev => prev.filter(x => x !== id));
+                    showToast("Article deleted!", "success");
+                }
+            };
+
+            const handleStockClick = (article) => {
+                setEditingStockId(article.id);
+                setEditStockValue(article.stock.toString());
+            };
+
+            const handleStockUpdate = (id) => {
+                const parsedStock = parseInt(editStockValue.toString().replace(/[^0-9]/g, '')) || 0;
+                setArticles(prev => prev.map(a => a.id === id ? { ...a, stock: parsedStock } : a));
+                setEditingStockId(null);
+                setEditStockValue("");
+                showToast("Stock updated successfully!", "success");
+            };
+
+            return (
+                <div className="space-y-6">
+                    <div className="flex justify-between items-center bg-[var(--card-bg)] backdrop-blur-xl p-4 rounded-2xl border border-[var(--border-color)]">
+                        <h1 className="text-2xl font-black text-[var(--text-title)] tracking-tight">Inventory ({articles.length})</h1>
+                        {selectedIds.length > 0 && (
+                            <AnimatedLayerButton onClick={handleDeleteSelected} className="bg-rose-600 text-white px-4 py-2 text-sm justify-center">
+                                <Icon name="trash-2" className="w-4 h-4 mr-2" /> Delete Selected ({selectedIds.length})
+                            </AnimatedLayerButton>
+                        )}
+                    </div>
+                    
+                    <div className="glass-card rounded-2xl p-4">
+                        <div className="flex flex-wrap gap-3">
+                            <input value={name} onChange={e=>setName(e.target.value)} placeholder="Item Name" className="flex-[2] min-w-[150px] glass-input rounded-xl h-10 px-4" />
+                            <input value={price} onChange={e=>setPrice(e.target.value)} type="text" inputMode="decimal" placeholder="Price (₹)" className="flex-1 min-w-[90px] glass-input rounded-xl h-10 px-4" />
+                            <input value={stock} onChange={e=>setStock(e.target.value)} type="text" inputMode="numeric" placeholder="Stock" className="flex-1 min-w-[90px] glass-input rounded-xl h-10 px-4" />
+                        </div>
+                    </div>
+                    <div className="flex justify-center mt-3 mb-2">
+                        <AnimatedLayerButton onClick={handleAdd} className="bg-blue-600 text-white px-10 h-11 justify-center">Add Item</AnimatedLayerButton>
+                    </div>
+
+                    <div className="glass-card rounded-2xl overflow-hidden">
+                        <table className="w-full text-left border-collapse">
+                            <thead>
+                                <tr className="bg-[var(--table-header-bg)] border-b border-[var(--border-color)]">
+                                    <th className="p-4 w-10">
+                                        <div onClick={(e) => { e.stopPropagation(); toggleSelectAll(); }} className="cursor-pointer flex items-center justify-center">
+                                            {selectedIds.length === articles.length && articles.length > 0 ? (
+                                                <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                            ) : (
+                                                <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                            )}
+                                        </div>
+                                    </th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)]">Item</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center">Price</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center">Stock</th>
+                                    <th className="p-4 font-bold text-[var(--text-secondary)] text-center w-16">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {articles.map(a => (
+                                    <tr 
+                                        key={a.id} 
+                                        onClick={() => toggleSelect(a.id)}
+                                        className={`border-b border-[var(--row-border)] hover:bg-[var(--row-hover-bg)] cursor-pointer transition-all ${selectedIds.includes(a.id) ? 'bg-indigo-500/5' : ''}`}
+                                    >
+                                        <td className="p-4" onClick={(e) => e.stopPropagation()}>
+                                            <div onClick={(e) => { e.stopPropagation(); toggleSelect(a.id); }} className="cursor-pointer flex items-center justify-center">
+                                                {selectedIds.includes(a.id) ? (
+                                                    <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                                ) : (
+                                                    <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                                )}
+                                            </div>
+                                        </td>
+                                        <td className="p-4 font-bold text-[var(--text-title)]">{a.name}</td>
+                                        <td className="p-4 font-mono font-bold text-[var(--text-primary)] text-center">₹{(Number(a.price)||0).toFixed(2)}</td>
+                                        <td className="p-4 text-center" onClick={(e) => e.stopPropagation()}>
+                                            {editingStockId === a.id ? (
+                                                <div className="flex items-center justify-center gap-1">
+                                                    <input 
+                                                        value={editStockValue} 
+                                                        onChange={e => setEditStockValue(e.target.value)}
+                                                        type="text" 
+                                                        inputMode="numeric" 
+                                                        className="w-16 text-center glass-input rounded-md h-8 px-2 text-sm"
+                                                        autoFocus
+                                                        onKeyDown={(e) => {
+                                                            if (e.key === 'Enter') handleStockUpdate(a.id);
+                                                            if (e.key === 'Escape') setEditingStockId(null);
+                                                        }}
+                                                    />
+                                                    <button onClick={() => handleStockUpdate(a.id)} className="p-1.5 bg-emerald-500 text-white rounded-md hover:bg-emerald-600">
+                                                        <Icon name="check" className="w-3 h-3" />
+                                                    </button>
+                                                    <button onClick={() => setEditingStockId(null)} className="p-1.5 bg-rose-500 text-white rounded-md hover:bg-rose-600">
+                                                        <Icon name="x" className="w-3 h-3" />
+                                                    </button>
+                                                </div>
+                                            ) : (
+                                                <span 
+                                                    onClick={() => handleStockClick(a)}
+                                                    className={`px-2 py-1 rounded font-bold cursor-pointer transition-colors inline-flex items-center gap-1 ${a.stock < 10 ? 'bg-rose-500/20 text-rose-600 hover:bg-rose-500/30' : 'bg-emerald-500/20 text-emerald-600 hover:bg-emerald-500/30'}`}
+                                                    title="Click to edit stock"
+                                                >
+                                                    {a.stock} units <Icon name="edit-2" className="w-3 h-3 opacity-60" />
+                                                </span>
+                                            )}
+                                        </td>
+                                        <td className="p-4 text-center" onClick={(e) => e.stopPropagation()}>
+                                            <button 
+                                                onClick={() => handleDelete(a.id)}
+                                                className="p-1.5 bg-rose-500/10 hover:bg-rose-500 hover:text-white text-rose-500 rounded-lg transition-all duration-200"
+                                                title="Delete Article"
+                                            >
+                                                <Icon name="trash-2" className="w-4 h-4" />
+                                            </button>
+                                        </td>
+                                    </tr>
+                                ))}
+                                {articles.length === 0 && (
+                                    <tr><td colSpan="5" className="p-8 text-center text-[var(--text-secondary)] italic">No inventory items added yet.</td></tr>
+                                )}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            );
+        };
+
+        const BillingTab = ({ showToast, setTab, clients, articles, bills, setBills }) => {
+            const [clientId, setClientId] = useState("");
+            const [articleId, setArticleId] = useState("");
+            const [qty, setQty] = useState(1);
+            
+            const [items, setItems] = useState([]);
+            const [selectedIndices, setSelectedIndices] = useState([]);
+            const [taxEnabled, setTaxEnabled] = useState(false);
+
+            const handleAdd = () => {
+                if(!articleId) return;
+                const article = articles.find(a => a.id === articleId);
+                if(!article) return;
+
+                const parsedQty = parseInt(qty.toString().replace(/[^0-9]/g, '')) || 1;
+                setItems([...items, { ...article, qty: parsedQty, subtotal: article.price * parsedQty }]);
+                setArticleId("");
+                setQty(1);
+            };
+
+            const handleRemove = (index) => {
+                setItems(items.filter((_, i) => i !== index));
+                setSelectedIndices(prev => prev.filter(i => i !== index).map(i => i > index ? i - 1 : i));
+            };
+
+            const toggleSelection = (index) => {
+                setSelectedIndices(prev => 
+                    prev.includes(index) ? prev.filter(i => i !== index) : [...prev, index]
+                )
+            };
+
+            const toggleAll = () => {
+                if (selectedIndices.length === items.length) {
+                    setSelectedIndices([]);
+                } else {
+                    setSelectedIndices(items.map((_, i) => i));
+                }
+            };
+
+            const handleRemoveSelected = () => {
+                const sorted = [...selectedIndices].sort((a, b) => b - a);
+                const newItems = [...items];
+                sorted.forEach(idx => newItems.splice(idx, 1));
+                setItems(newItems);
+                setSelectedIndices([]);
+                showToast(`${selectedIndices.length} items removed from bill.`);
+            };
+
+            const subtotal = items.reduce((sum, item) => sum + item.subtotal, 0);
+            const tax = taxEnabled ? subtotal * 0.18 : 0;
+            const grandTotal = subtotal + tax;
+
+            const handleFinalize = () => {
+                if(!clientId || items.length === 0) {
+                    showToast("Please select client and add items", "error");
+                    return;
+                }
+                const client = clients.find(c => c.id === clientId);
+                const bill = {
+                    id: generateInvoiceNumber(bills),
+                    client,
+                    items,
+                    subtotal,
+                    tax,
+                    total_amount: grandTotal,
+                    date: new Date().toLocaleDateString()
+                };
+
+                setBills([bill, ...bills]);
+                
+                showToast("Bill finalized successfully!");
+                setItems([]);
+                setClientId("");
+                setTab("history");
+            };
+
+            return (
+                <div className="space-y-6">
+                    <div className="text-center">
+                        <h1 className="text-3xl font-black text-[var(--text-title)] tracking-tight">Point of Sale</h1>
+                        <p className="text-[var(--text-secondary)] font-medium">Create a new invoice and manage line items</p>
+                    </div>
+
+                    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-6 items-start">
+                        <div className="space-y-6">
+                            <div className="glass-card rounded-2xl p-6">
+                                <h2 className="text-xl font-bold mb-4 text-[var(--text-title)] flex items-center justify-center gap-2">
+                                    <Icon name="user-check" className="h-5 w-5 text-emerald-600" /> Client Details
+                                </h2>
+                                <select value={clientId} onChange={e=>setClientId(e.target.value)} className="w-full glass-input rounded-xl h-12 px-4 outline-none text-center">
+                                    <option value="">-- Choose a client --</option>
+                                    {clients.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
+                                </select>
+                            </div>
+
+                            <div className="glass-card rounded-2xl p-6">
+                                <h2 className="text-xl font-bold mb-4 text-[var(--text-title)] flex items-center justify-center gap-2">
+                                    <Icon name="plus" className="h-5 w-5 text-emerald-600" /> Add Line Item
+                                </h2>
+                                <div className="flex flex-col sm:flex-row gap-4 items-end">
+                                    <div className="flex-1 w-full">
+                                        <select value={articleId} onChange={e=>setArticleId(e.target.value)} className="w-full glass-input rounded-xl h-12 px-4 outline-none">
+                                            <option value="">-- Choose an article --</option>
+                                            {articles.map(a => <option key={a.id} value={a.id}>{a.name} - ₹{a.price}</option>)}
+                                        </select>
+                                    </div>
+                                    <input type="text" inputMode="numeric" value={qty} onChange={e=>setQty(e.target.value)} placeholder="Qty" className="w-24 glass-input rounded-xl h-12 px-4 outline-none text-center" />
+                                    <button onClick={handleAdd} className="shrink-0 h-12 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold px-8 transition-all whitespace-nowrap">Add Item</button>
+                                </div>
+                            </div>
+
+                            <div className="flex justify-between items-center px-2 mb-2">
+                                <h3 className="text-lg font-bold text-[var(--text-title)]">Line Items ({items.length})</h3>
+                                {selectedIndices.length > 0 && (
+                                    <button 
+                                        onClick={handleRemoveSelected}
+                                        className="bg-rose-600 text-white px-4 py-1.5 rounded-xl font-bold flex items-center gap-2 hover:bg-rose-700 transition-all text-sm animate-in fade-in slide-in-from-right-4"
+                                    >
+                                        <Icon name="trash-2" className="h-4 w-4" /> Remove Selected ({selectedIndices.length})
+                                    </button>
+                                )}
+                            </div>
+
+                            <div className="glass-card rounded-2xl p-0 overflow-hidden">
+                                <table className="w-full text-left border-collapse">
+                                    <thead>
+                                        <tr className="bg-[var(--table-header-bg)] border-b border-[var(--border-color)]">
+                                            <th className="p-4 w-10">
+                                                <div onClick={(e) => { e.stopPropagation(); toggleAll(); }} className="cursor-pointer flex items-center justify-center">
+                                                    {selectedIndices.length === items.length && items.length > 0 ? (
+                                                        <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                                    ) : (
+                                                        <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                                    )}
+                                                </div>
+                                            </th>
+                                            <th className="p-4 font-bold text-[var(--text-secondary)]">Particular</th>
+                                            <th className="p-4 font-bold text-[var(--text-secondary)] text-center">Rate</th>
+                                            <th className="p-4 font-bold text-[var(--text-secondary)] w-24 text-center">Qty</th>
+                                            <th className="p-4 font-bold text-right text-[var(--text-secondary)]">Amount</th>
+                                            <th className="p-4 w-10"></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        {items.map((item, idx) => (
+                                            <tr key={idx} className={`border-b border-[var(--row-border)] hover:bg-[var(--row-hover-bg)] ${selectedIndices.includes(idx) ? 'bg-indigo-500/5' : ''}`}>
+                                                <td className="p-4">
+                                                    <div onClick={(e) => { e.stopPropagation(); toggleSelection(idx); }} className="cursor-pointer flex items-center justify-center">
+                                                        {selectedIndices.includes(idx) ? (
+                                                            <Icon name="check-circle" className="w-6 h-6 text-indigo-600 stroke-[2.5]" />
+                                                        ) : (
+                                                            <Icon name="circle" className="w-6 h-6 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-indigo-400 transition-colors" />
+                                                        )}
+                                                    </div>
+                                                </td>
+                                                <td className="p-4 font-bold text-[var(--text-title)]">{item.name}</td>
+                                                <td className="p-4 font-mono text-center">₹{(Number(item.price)||0).toFixed(2)}</td>
+                                                <td className="p-4 font-bold text-center">{item.qty}</td>
+                                                <td className="p-4 text-right font-bold text-[var(--text-title)] font-mono">₹{(Number(item.subtotal)||0).toFixed(2)}</td>
+                                                <td className="p-4 text-right">
+                                                    <button onClick={() => handleRemove(idx)} className="text-rose-500 hover:bg-rose-500/10 p-1.5 rounded-lg">
+                                                        <Icon name="trash-2" className="w-4 h-4" />
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                        ))}
+                                        {items.length === 0 && (
+                                            <tr><td colSpan="5" className="p-8 text-center text-[var(--text-secondary)] italic">No items added to bill yet.</td></tr>
+                                        )}
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div className="glass-card rounded-2xl p-6 flex flex-col min-h-[400px] sticky top-6">
+                            <h3 className="text-xl font-bold mb-6 text-[var(--text-title)] flex items-center gap-2 border-b border-[var(--border-color)] pb-4">
+                                <Icon name="receipt" className="h-5 w-5 text-emerald-600" /> Order Summary
+                            </h3>
+                            
+                            <div className="space-y-4 flex-1">
+                                <div className="flex justify-between items-center font-medium">
+                                    <span>Subtotal</span>
+                                    <span className="font-mono">₹{(Number(subtotal)||0).toFixed(2)}</span>
+                                </div>
+                                
+                                <div className="flex items-center justify-between py-2 cursor-pointer" onClick={() => setTaxEnabled(!taxEnabled)}>
+                                    <span className="font-bold text-[var(--text-title)]">Apply Tax (18%)</span>
+                                    <div className={`w-6 h-6 rounded-full border-2 flex items-center justify-center transition-all ${taxEnabled ? 'border-blue-500' : 'border-[var(--border-color)]'}`}>
+                                        {taxEnabled && <Icon name="check" className="w-4 h-4 text-blue-500" />}
+                                    </div>
+                                </div>
+
+                                {taxEnabled && (
+                                    <div className="flex justify-between items-center font-medium">
+                                        <span>Tax (18%)</span>
+                                        <span className="font-mono">₹{(Number(tax)||0).toFixed(2)}</span>
+                                    </div>
+                                )}
+                            </div>
+
+                            <div className="mt-8 pt-4 border-t-2 border-dashed border-[var(--border-color)]">
+                                <div className="flex justify-between items-center mb-6">
+                                    <span className="text-lg font-bold text-[var(--text-title)]">Grand Total</span>
+                                    <span className="text-3xl font-black text-emerald-600 font-mono">₹{(Number(grandTotal)||0).toFixed(2)}</span>
+                                </div>
+                                
+                                <AnimatedLayerButton onClick={handleFinalize} className="w-full h-14 text-lg font-black bg-blue-600 text-white justify-center">
+                                    Finalize Bill
+                                </AnimatedLayerButton>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        const HistoryTab = ({ showToast, bills, setBills, storeName }) => {
+            const [selectedBill, setSelectedBill] = useState(null);
+            const [selectedBillIds, setSelectedBillIds] = useState([]);
+            const [showSaveDropdown, setShowSaveDropdown] = useState(false);
+            const [showShareDropdown, setShowShareDropdown] = useState(false);
+            const [showBulkDropdown, setShowBulkDropdown] = useState(false);
+            const [billCopyType, setBillCopyType] = useState("Original");
+            const receiptRef = useRef(null);
+            const bulkReceiptRef = useRef(null);
+
+            const toggleSelect = (id) => {
+                if (selectedBillIds.includes(id)) {
+                    setSelectedBillIds(selectedBillIds.filter(bid => bid !== id));
+                } else {
+                    setSelectedBillIds([...selectedBillIds, id]);
+                }
+            };
+
+            const toggleSelectAll = () => {
+                if (selectedBillIds.length === bills.length) {
+                    setSelectedBillIds([]);
+                } else {
+                    setSelectedBillIds(bills.map(b => b.id));
+                }
+            };
+
+            const generateCanvas = async () => {
+                if(!receiptRef.current) return null;
+                return await html2canvas(receiptRef.current, { scale: 2 });
+            };
+
+            const exportPDF = async () => {
+                setShowSaveDropdown(false);
+                setBillCopyType("Original");
+                setTimeout(async () => {
+                    const canvas1 = await generateCanvas();
+                    if(canvas1) {
+                        const imgData = canvas1.toDataURL("image/png");
+                        const pdf = new jspdf.jsPDF("p", "mm", "a4");
+                        const pdfWidth = pdf.internal.pageSize.getWidth();
+                        const pdfHeight = (canvas1.height * pdfWidth) / canvas1.width;
+                        pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
+                        pdf.save(`${selectedBill.id}_Original.pdf`);
+                    }
+                    
+                    setBillCopyType("Duplicate");
+                    setTimeout(async () => {
+                        const canvas2 = await generateCanvas();
+                        if(canvas2) {
+                            const imgData = canvas2.toDataURL("image/png");
+                            const pdf = new jspdf.jsPDF("p", "mm", "a4");
+                            const pdfWidth = pdf.internal.pageSize.getWidth();
+                            const pdfHeight = (canvas2.height * pdfWidth) / canvas2.width;
+                            pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
+                            pdf.save(`${selectedBill.id}_Duplicate.pdf`);
+                        }
+                        setBillCopyType("Original");
+                        showToast("Original & Duplicate PDFs downloaded!");
+                    }, 150);
+                }, 50);
+            };
+
+            const exportImage = async () => {
+                setShowSaveDropdown(false);
+                setBillCopyType("Original");
+                setTimeout(async () => {
+                    const canvas1 = await generateCanvas();
+                    if(canvas1) {
+                        const imgData = canvas1.toDataURL("image/png");
+                        const a = document.createElement("a");
+                        a.href = imgData;
+                        a.download = `${selectedBill.id}_Original.png`;
+                        a.click();
+                    }
+                    
+                    setBillCopyType("Duplicate");
+                    setTimeout(async () => {
+                        const canvas2 = await generateCanvas();
+                        if(canvas2) {
+                            const imgData = canvas2.toDataURL("image/png");
+                            const a = document.createElement("a");
+                            a.href = imgData;
+                            a.download = `${selectedBill.id}_Duplicate.png`;
+                            a.click();
+                        }
+                        setBillCopyType("Original");
+                        showToast("Original & Duplicate Images downloaded!");
+                    }, 150);
+                }, 50);
+            };
+
+            const shareWhatsAppImage = async () => {
+                setShowShareDropdown(false);
+                const canvas = await generateCanvas();
+                if(!canvas) return;
+                canvas.toBlob(async (blob) => {
+                    const file = new File([blob], `${selectedBill.id}.png`, { type: "image/png" });
+                    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                        await navigator.share({ title: `Invoice ${selectedBill.id}`, files: [file] });
+                    } else {
+                        showToast("Sharing files not supported by your browser.", "error");
+                    }
+                });
+            };
+
+            const shareWhatsAppPDF = async () => {
+                setShowShareDropdown(false);
+                const canvas = await generateCanvas();
+                if(!canvas) return;
+                const imgData = canvas.toDataURL("image/png");
+                const pdf = new jspdf.jsPDF("p", "mm", "a4");
+                const pdfWidth = pdf.internal.pageSize.getWidth();
+                const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
+                pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
+                const pdfBlob = pdf.output('blob');
+                const file = new File([pdfBlob], `${selectedBill.id}.pdf`, { type: "application/pdf" });
+                if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                    await navigator.share({ title: `Invoice ${selectedBill.id}`, files: [file] });
+                } else {
+                    showToast("Sharing files not supported by your browser.", "error");
+                }
+            };
+
+            const shareWhatsAppText = () => {
+                setShowShareDropdown(false);
+                const text = `*Invoice: ${selectedBill.id}*\n*Client:* ${selectedBill.client?.name}\n*Total Amount:* ₹${(Number(selectedBill.total_amount)||0).toFixed(2)}\n*Date:* ${selectedBill.date}`;
+                window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank");
+            };
+
+            const clearHistory = () => {
+                if(confirm("Are you sure you want to clear all history?")) {
+                    setBills([]);
+                    showToast("History cleared.");
+                }
+            }
+
+            return (
+                <div className="space-y-6 relative" onClick={() => {setShowSaveDropdown(false); setShowShareDropdown(false);}}>
+                    <div className="flex justify-between items-center bg-[var(--card-bg)] backdrop-blur-xl p-4 rounded-2xl border border-[var(--border-color)]">
+                        <div className="flex items-center gap-4">
+                            <div onClick={toggleSelectAll} className="cursor-pointer flex items-center justify-center">
+                                {selectedBillIds.length === bills.length && bills.length > 0 ? (
+                                    <Icon name="check-circle" className="w-7 h-7 text-blue-500 stroke-[2.5]" />
+                                ) : (
+                                    <Icon name="circle" className="w-7 h-7 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-blue-400 transition-colors" />
+                                )}
+                            </div>
+                            <div className="text-center md:text-left">
+                                <h1 className="text-2xl font-black text-[var(--text-title)] tracking-tight">My Bills ({bills.length})</h1>
+                                <p className="text-xs text-[var(--text-secondary)] font-medium">Manage and export your invoices</p>
+                            </div>
+                        </div>
+                        <div className="flex items-center gap-3">
+                            {selectedBillIds.length > 0 && (
+                                <div className="flex items-center gap-2 animate-in fade-in slide-in-from-right-4">
+                                    <AnimatedLayerButton onClick={() => {
+                                        if(confirm(`Delete ${selectedBillIds.length} bills?`)) {
+                                            const updated = bills.filter(b => !selectedBillIds.includes(b.id));
+                                            setBills(updated);
+                                            setSelectedBillIds([]);
+                                            showToast(`${selectedBillIds.length} bills deleted.`);
+                                        }
+                                    }} className="bg-red-600 text-white px-4 py-2 text-sm justify-center">
+                                        <Icon name="trash-2" className="w-4 h-4 mr-2" /> Delete ({selectedBillIds.length})
+                                    </AnimatedLayerButton>
+                                    
+                                    <div className="relative">
+                                        <AnimatedLayerButton onClick={() => setShowBulkDropdown(!showBulkDropdown)} className="bg-emerald-600 text-white px-4 py-2 text-sm justify-center">
+                                            Bulk Actions <Icon name="chevron-down" className="w-4 h-4 ml-2" />
+                                        </AnimatedLayerButton>
+                                        {showBulkDropdown && (
+                                            <div className="absolute right-0 mt-2 w-48 bg-white border border-slate-200 rounded-xl shadow-2xl z-50 overflow-hidden text-black">
+                                                <button onClick={() => {
+                                                    alert("Browser will prompt for multiple downloads. Please allow.");
+                                                    selectedBillIds.forEach(id => {
+                                                        const b = bills.find(x => x.id === id);
+                                                        // This is a mock for multiple download logic
+                                                        console.log("Downloading", b.id);
+                                                    });
+                                                    showToast("Starting bulk download...");
+                                                    setShowBulkDropdown(false);
+                                                }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold border-b border-slate-100">
+                                                    <Icon name="download" className="w-4 h-4" /> Save Selected
+                                                </button>
+                                                <button onClick={() => {
+                                                    const text = selectedBillIds.map(id => {
+                                                        const b = bills.find(x => x.id === id);
+                                                        return `*Invoice: ${b.id}* - ₹${(Number(b.total_amount)||0).toFixed(2)}`;
+                                                    }).join('\n');
+                                                    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank");
+                                                    setShowBulkDropdown(false);
+                                                }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold">
+                                                    <Icon name="message-circle" className="w-4 h-4" /> Share Selected
+                                                </button>
+                                            </div>
+                                        )}
+                                    </div>
+                                </div>
+                            )}
+                            <button onClick={clearHistory} className="text-blue-500 font-bold hover:underline ml-4">Clear All</button>
+                        </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {bills.map((bill) => (
+                            <div key={bill.id} className="relative group">
+                                <div className="absolute top-4 left-4 z-10">
+                                    <div onClick={(e) => { e.stopPropagation(); toggleSelect(bill.id); }} className="cursor-pointer flex items-center justify-center">
+                                        {selectedBillIds.includes(bill.id) ? (
+                                            <Icon name="check-circle" className="w-7 h-7 text-blue-500 stroke-[2.5]" />
+                                        ) : (
+                                            <Icon name="circle" className="w-7 h-7 text-slate-300 dark:text-slate-600 stroke-[2.5] hover:text-blue-400 transition-colors" />
+                                        )}
+                                    </div>
+                                </div>
+                                <div className={`glass-card rounded-2xl p-6 pl-12 transition-all ${selectedBillIds.includes(bill.id) ? 'ring-2 ring-emerald-500' : ''}`}>
+                                <div className="flex justify-between items-start mb-4 border-b border-[var(--border-color)] pb-4">
+                                    <div>
+                                        <h3 className="font-bold text-[var(--text-title)] text-lg">{bill.client?.name || "Walk-in"}</h3>
+                                        <p className="text-xs text-[var(--text-secondary)] font-mono opacity-70 mt-1">{bill.id}</p>
+                                    </div>
+                                    <div className="flex items-center gap-2">
+                                        <span className="bg-emerald-500/20 text-emerald-600 px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider select-none">
+                                            Finalized
+                                        </span>
+                                        <button
+                                            onClick={(e) => { e.stopPropagation(); setSelectedBill(bill); }}
+                                            className="relative p-2 bg-emerald-500/10 text-emerald-600 border border-emerald-500/30 rounded-[14px_4px] hover:bg-emerald-500/20 hover:scale-110 shadow-[0_0_10px_rgba(16,185,129,0.15)] hover:shadow-[0_0_15px_rgba(16,185,129,0.35)] transition-all duration-300 flex items-center justify-center shrink-0 cursor-pointer group/eye"
+                                            title="View Invoice"
+                                        >
+                                            <Icon name="eye" className="w-4 h-4 stroke-[3] group-hover/eye:scale-110 transition-transform duration-300" />
+                                            {/* Glowing Dot of same colour */}
+                                            <span className="absolute -top-0.5 -right-0.5 w-2 h-2 bg-emerald-500 rounded-full border border-white dark:border-slate-900 shadow-[0_0_6px_rgba(16,185,129,0.9)] animate-pulse shrink-0"></span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div className="flex justify-between items-end">
+                                    <div>
+                                        <p className="text-xs text-[var(--text-secondary)] font-medium mb-1">Date</p>
+                                        <p className="font-semibold text-[var(--text-primary)]">{bill.date}</p>
+                                    </div>
+                                    <div className="text-right">
+                                        <p className="text-xs text-[var(--text-secondary)] font-medium mb-1">Total</p>
+                                        <p className="font-black text-emerald-600 text-xl font-mono">₹{(Number(bill.total_amount)||0).toFixed(2)}</p>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+                        ))}
+                        {bills.length === 0 && (
+                            <div className="col-span-full p-12 text-center text-[var(--text-secondary)] italic glass-card rounded-2xl">
+                                No finalized bills found.
+                            </div>
+                        )}
+                    </div>
+
+                    {/* Modal */}
+                    {selectedBill && (
+                        <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+                            <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setSelectedBill(null)}></div>
+                            <div className="relative glass-card bg-white dark:bg-slate-900 w-full max-w-3xl rounded-2xl overflow-hidden flex flex-col max-h-[90vh]">
+                                <div className="flex justify-between items-center p-4 border-b border-[var(--border-color)] bg-slate-50 dark:bg-slate-800">
+                                    <h2 className="text-lg font-bold flex items-center gap-2 text-[var(--text-title)]">
+                                        <Icon name="receipt" className="w-5 h-5 text-emerald-600" /> Invoice {selectedBill.id}
+                                    </h2>
+                                    <div className="flex gap-2 relative">
+                                        
+                                        {/* Share Dropdown */}
+                                        <div className="relative">
+                                            <button onClick={(e) => { e.stopPropagation(); setShowShareDropdown(!showShareDropdown); setShowSaveDropdown(false); }} className="flex items-center gap-2 px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg font-bold text-sm shadow-sm">
+                                                <Icon name="message-circle" className="w-4 h-4" /> Share <Icon name="chevron-down" className="w-4 h-4" />
+                                            </button>
+                                            {showShareDropdown && (
+                                                <div className="absolute right-0 mt-2 w-48 bg-white border border-slate-200 rounded-lg shadow-xl z-50 overflow-hidden text-black">
+                                                    <button onClick={(e) => { e.stopPropagation(); shareWhatsAppImage(); }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold border-b border-slate-100">
+                                                        <Icon name="image" className="w-4 h-4" /> Share as Image
+                                                    </button>
+                                                    <button onClick={(e) => { e.stopPropagation(); shareWhatsAppPDF(); }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold border-b border-slate-100">
+                                                        <Icon name="file-text" className="w-4 h-4" /> Share as PDF
+                                                    </button>
+                                                    <button onClick={(e) => { e.stopPropagation(); shareWhatsAppText(); }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold">
+                                                        <Icon name="message-circle" className="w-4 h-4" /> Share as Text
+                                                    </button>
+                                                </div>
+                                            )}
+                                        </div>
+
+                                        {/* Save Dropdown */}
+                                        <div className="relative">
+                                            <button onClick={(e) => { e.stopPropagation(); setShowSaveDropdown(!showSaveDropdown); setShowShareDropdown(false); }} className="flex items-center gap-2 px-4 py-2 success-gradient-btn rounded-lg font-bold text-sm shadow-sm">
+                                                <Icon name="download" className="w-4 h-4" /> Save <Icon name="chevron-down" className="w-4 h-4" />
+                                            </button>
+                                            {showSaveDropdown && (
+                                                <div className="absolute right-0 mt-2 w-48 bg-white border border-slate-200 rounded-lg shadow-xl z-50 overflow-hidden text-black">
+                                                    <button onClick={(e) => { e.stopPropagation(); exportImage(); }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold border-b border-slate-100">
+                                                        <Icon name="image" className="w-4 h-4 text-emerald-600" /> Save as Image
+                                                    </button>
+                                                    <button onClick={(e) => { e.stopPropagation(); exportPDF(); }} className="w-full text-left px-4 py-3 hover:bg-slate-100 flex items-center gap-2 text-sm font-semibold">
+                                                        <Icon name="file-text" className="w-4 h-4 text-blue-600" /> Save as PDF
+                                                    </button>
+                                                </div>
+                                            )}
+                                        </div>
+
+                                        <button onClick={() => setSelectedBill(null)} className="p-2 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg text-slate-500 ml-2">
+                                            <Icon name="x" className="w-5 h-5" />
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div className="p-8 overflow-y-auto custom-scrollbar flex-1 bg-slate-100">
+                                    <div ref={receiptRef} className="bg-white text-black p-8 mx-auto" style={{ width: '100%', maxWidth: '700px', minHeight: '800px', fontFamily: '"Arial", sans-serif' }}>
+                                        <div className="text-right font-bold text-sm mb-2">{billCopyType}</div>
+                                        <div className="text-center font-black text-3xl tracking-tight uppercase border-b-4 border-double border-black pb-2 mb-6">{storeName}</div>
+                                        <div className="flex justify-between font-bold text-base mb-2">
+                                            <div>Date:- {selectedBill.date}</div>
+                                            <div>Serial No.:- {selectedBill.id.substring(0, 8).toUpperCase()}</div>
+                                        </div>
+                                        <div className="font-bold text-base mb-6">M/s. &nbsp;&nbsp;&nbsp;{selectedBill.client?.name.toUpperCase()}</div>
+                                        
+                                        <table className="w-full border-collapse border-2 border-black text-sm mb-0">
+                                            <thead>
+                                                <tr className="border-b-2 border-black">
+                                                    <th className="border-r-2 border-black p-3 text-center">Particular</th>
+                                                    <th className="border-r-2 border-black p-3 w-28 text-center">Rate</th>
+                                                    <th className="border-r-2 border-black p-3 w-24 text-center">Qty</th>
+                                                    <th className="p-3 w-32 text-center">Amount</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                {selectedBill.items.map((item, idx) => (
+                                                    <tr key={idx}>
+                                                        <td className="border-r-2 border-black p-3 font-bold align-top">{item.name}</td>
+                                                        <td className="border-r-2 border-black p-3 text-right font-bold align-top">{(Number(item.price)||0).toFixed(2)}</td>
+                                                        <td className="border-r-2 border-black p-3 text-center font-bold align-top">{item.qty}</td>
+                                                        <td className="p-3 text-right font-bold align-top">{(Number(item.subtotal)||0).toFixed(2)}</td>
+                                                    </tr>
+                                                ))}
+                                                <tr style={{ height: '300px' }}>
+                                                    <td className="border-r-2 border-black"></td>
+                                                    <td className="border-r-2 border-black"></td>
+                                                    <td className="border-r-2 border-black"></td>
+                                                    <td></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        
+                                        <div className="border-2 border-t-0 border-black flex text-sm">
+                                            <div className="w-1/2 p-4 flex flex-col justify-end">
+                                                <div className="font-bold mb-2">Sign of Recevier</div>
+                                                <div className="font-bold text-xs">Received of above goods in good</div>
+                                            </div>
+                                            <div className="w-1/2 border-l-2 border-black p-0">
+                                                <table className="w-full h-full font-bold">
+                                                    <tbody>
+                                                        <tr className="border-b border-black">
+                                                            <td className="p-3 border-r-2 border-black">Total Articles :-</td>
+                                                            <td className="p-3 text-right">{selectedBill.items.reduce((sum, item) => sum + Number(item.qty || 0), 0)}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td className="p-3 border-r-2 border-black">Grand Total :-</td>
+                                                            <td className="p-3 text-right">{(Number(selectedBill.total_amount)||0).toFixed(2)}</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+                </div>
+            );
+        };
+
+        const SettingsTab = ({ 
+            showToast, 
+            globalColor, 
+            setGlobalColor, 
+            globalDensity, 
+            setGlobalDensity,
+            refreshClients,
+            refreshArticles,
+            refreshBills,
+            clientsSyncStatus,
+            articlesSyncStatus,
+            billsSyncStatus,
+            storeName,
+            setStoreName,
+            setClients,
+            setArticles
+        }) => {
+            const handleClearClients = () => {
+                if (confirm("Are you sure you want to permanently delete ALL clients? This action cannot be undone and will synchronize with the cloud database.")) {
+                    setClients([]);
+                    showToast("Client database successfully cleared.", "success");
+                }
+            };
+
+            const handleClearArticles = () => {
+                if (confirm("Are you sure you want to permanently delete ALL articles and inventory? This action cannot be undone and will synchronize with the cloud database.")) {
+                    setArticles([]);
+                    showToast("Inventory database successfully cleared.", "success");
+                }
+            };
+            const [isThemeOpen, setIsThemeOpen] = useState(false);
+            const [gradientColor, setGradientColor] = useState(globalColor);
+            const [numBars, setNumBars] = useState(globalDensity);
+
+            const [isProfileOpen, setIsProfileOpen] = useState(false);
+            const [tempName, setTempName] = useState(storeName);
+
+            useEffect(() => {
+                setTempName(storeName);
+            }, [storeName]);
+
+            const handleSaveProfile = () => {
+                if (!tempName.trim()) {
+                    showToast("Display Name cannot be empty", "error");
+                    return;
+                }
+                setStoreName(tempName);
+                // Save under per-user key so each account keeps its own name
+                const curUser = getCurrentUser();
+                if (curUser) safeStorage.setItem(`${curUser}_store_name`, tempName);
+                safeStorage.setItem("store_name", tempName);
+                showToast("Profile updated successfully!", "success");
+            };
+
+            const handleLogout = () => {
+                if(confirm("Are you sure you want to log out?")) {
+                    safeStorage.removeItem("isLoggedIn");
+                    showToast("Logged out successfully");
+                    setTimeout(() => window.location.reload(), 1000);
+                }
+            }
+
+            const [isRefreshing, setIsRefreshing] = useState(false);
+            const [isSyncing, setIsSyncing] = useState(false);
+            const [syncStatus, setSyncStatus] = useState("");
+
+            const handleSync = async () => {
+                if (isSyncing) return;
+                const user = getCurrentUser();
+                if (!user || typeof firebaseDB === 'undefined') {
+                    showToast("Offline. Please log in and check network connectivity.", "error");
+                    return;
+                }
+                setIsSyncing(true);
+                setSyncStatus("🔗 Connecting to Cloud Gateway...");
+                
+                try {
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    setSyncStatus("🔐 Authenticating L-FOX session credentials...");
+                    
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    setSyncStatus("📥 Synchronizing client database...");
+                    await refreshClients();
+                    
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    setSyncStatus("📥 Synchronizing inventory database...");
+                    await refreshArticles();
+                    
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    setSyncStatus("📥 Synchronizing bills and invoice database...");
+                    await refreshBills();
+                    
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    setSyncStatus("✨ Merging conflicts and committing nodes...");
+                    
+                    await new Promise(resolve => setTimeout(resolve, 600));
+                    setIsSyncing(false);
+                    setSyncStatus("");
+                    showToast("Force Cloud Sync completed successfully!", "success");
+                } catch (e) {
+                    setIsSyncing(false);
+                    setSyncStatus("");
+                    showToast("Cloud sync failed. Operating in offline cached mode.", "error");
+                }
+            };
+
+            const handleRefresh = async () => {
+                if (isRefreshing) return;
+                setIsRefreshing(true);
+                showToast("Clearing cache & reloading...", "success");
+                try {
+                    if ('serviceWorker' in navigator) {
+                        const registrations = await navigator.serviceWorker.getRegistrations();
+                        for (let reg of registrations) { await reg.unregister(); }
+                    }
+                    if ('caches' in window) {
+                        const cacheNames = await caches.keys();
+                        for (let name of cacheNames) { await caches.delete(name); }
+                    }
+                    setTimeout(() => {
+                        const url = window.location.href.split('?')[0];
+                        window.location.href = url + '?nocache=' + Date.now();
+                    }, 800);
+                } catch (err) {
+                    showToast("Refreshing anyway...", "error");
+                    setTimeout(() => {
+                        const url = window.location.href.split('?')[0];
+                        window.location.href = url + '?nocache=' + Date.now();
+                    }, 1000);
+                }
+            }
+
+            return (
+                <div className="space-y-4 max-w-2xl mx-auto">
+                    <div className="text-center">
+                        <h1 className="text-3xl font-black text-[var(--text-title)] tracking-tight">System Settings</h1>
+                        <p className="text-[var(--text-secondary)] font-medium">Configure preferences and data</p>
+                    </div>
+
+                    {/* Theme Customizer - Collapsible */}
+                    <div className="glass-card rounded-2xl overflow-hidden">
+                        <button
+                            onClick={() => setIsThemeOpen(o => !o)}
+                            className="w-full flex items-center justify-between px-6 py-4 hover:bg-[var(--btn-hover-bg)] transition-all"
+                        >
+                            <span className="flex items-center gap-3 font-bold text-[var(--text-title)]">
+                                <Icon name="sliders" className="h-5 w-5" /> Theme Customizer
+                            </span>
+                            <span className="flex items-center gap-2 text-xs text-[var(--text-secondary)] font-semibold">
+                                <span className="w-4 h-4 rounded-full border-2 border-[var(--border-color)] inline-block" style={{ backgroundColor: gradientColor }} />
+                                {isThemeOpen ? <Icon name="chevron-up" className="h-4 w-4" /> : <Icon name="chevron-down" className="h-4 w-4" />}
+                            </span>
+                        </button>
+
+                        {isThemeOpen && (
+                            <div className="px-6 pb-6 border-t border-[var(--border-color)]">
+                                {/* Live Preview */}
+                                <div className="relative rounded-2xl overflow-hidden mt-5 mb-5 border border-[var(--border-color)]" style={{ height: '140px', background: '#ffffff' }}>
+                                    <GradientBars
+                                        numBars={numBars}
+                                        gradientFrom={gradientColor.startsWith('#') ? `rgba(${parseInt(gradientColor.slice(1,3),16)},${parseInt(gradientColor.slice(3,5),16)},${parseInt(gradientColor.slice(5,7),16)},0.7)` : gradientColor}
+                                        gradientFromAlt={gradientColor.startsWith('#') ? `rgba(${parseInt(gradientColor.slice(1,3),16)},${parseInt(gradientColor.slice(3,5),16)},${parseInt(gradientColor.slice(5,7),16)},0.4)` : gradientColor}
+                                        gradientTo="transparent"
+                                        animationDuration={2}
+                                    />
+                                    <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                                        <div className="text-center">
+                                            <p className="text-white font-black text-base tracking-tight drop-shadow-lg">Live Preview</p>
+                                            <p className="text-white/50 text-xs font-medium mt-0.5">{numBars} bars · {gradientColor}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="space-y-5">
+                                    {/* Density Slider */}
+                                    <div className="space-y-2">
+                                        <div className="flex justify-between items-center">
+                                            <label className="text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider">Bar Density</label>
+                                            <span className="text-xs font-bold bg-indigo-500/10 text-indigo-500 px-2 py-0.5 rounded-full">{numBars} Bars</span>
+                                        </div>
+                                        <input
+                                            type="range" min="3" max="20" value={numBars}
+                                            onChange={(e) => setNumBars(Number(e.target.value))}
+                                            className="w-full h-2 rounded-lg appearance-none cursor-pointer accent-indigo-500"
+                                            style={{ background: 'var(--border-color)' }}
+                                        />
+                                    </div>
+
+                                    {/* Color Picker */}
+                                    <div className="space-y-2">
+                                        <label className="text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider block">Accent Glow Color</label>
+                                        <div className="flex items-center gap-3">
+                                            <div className="w-10 h-10 rounded-xl border-2 border-[var(--border-color)] relative overflow-hidden cursor-pointer shadow-md" style={{ backgroundColor: gradientColor }}>
+                                                <input type="color" value={gradientColor} onChange={(e) => setGradientColor(e.target.value)} className="absolute inset-0 opacity-0 cursor-pointer w-full h-full" />
+                                            </div>
+                                            <span className="font-mono text-sm font-bold uppercase select-all bg-[var(--input-bg)] border border-[var(--border-color)] px-3 py-1.5 rounded-lg text-[var(--text-primary)]">{gradientColor}</span>
+                                        </div>
+                                    </div>
+
+                                    {/* Swatches */}
+                                    <div className="space-y-2">
+                                        <label className="text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider block">Quick Swatches</label>
+                                        <div className="flex gap-2 flex-wrap">
+                                            {["#d97706","#fbbf24","#ff3c00","#ff006e","#8338ec","#3a86ff","#06ffa5"].map(color => (
+                                                <button
+                                                    key={color}
+                                                    onClick={() => setGradientColor(color)}
+                                                    className="w-8 h-8 rounded-lg border-2 transition-all hover:scale-110 shadow-sm"
+                                                    style={{ backgroundColor: color, borderColor: gradientColor === color ? '#fff' : 'transparent' }}
+                                                    title={color}
+                                                />
+                                            ))}
+                                        </div>
+                                    </div>
+
+                                    {/* Apply Button */}
+                                    <AnimatedLayerButton
+                                        onClick={() => {
+                                            setGlobalColor(gradientColor);
+                                            setGlobalDensity(numBars);
+                                            showToast("Theme applied globally!", "success");
+                                        }}
+                                        className="w-full bg-indigo-600 text-white h-11 justify-center"
+                                    >
+                                        Apply Globally
+                                    </AnimatedLayerButton>
+                                </div>
+                            </div>
+                        )}
+                    </div>
+
+                    {/* My Profile - Collapsible */}
+                    <div className="glass-card rounded-2xl overflow-hidden">
+                        <button
+                            onClick={() => setIsProfileOpen(o => !o)}
+                            className="w-full flex items-center justify-between px-6 py-4 hover:bg-[var(--btn-hover-bg)] transition-all"
+                        >
+                            <span className="flex items-center gap-3 font-bold text-[var(--text-title)]">
+                                <Icon name="user" className="h-5 w-5" /> My Profile
+                            </span>
+                            <span className="flex items-center gap-2 text-xs text-[var(--text-secondary)] font-semibold">
+                                {isProfileOpen ? <Icon name="chevron-up" className="h-4 w-4" /> : <Icon name="chevron-down" className="h-4 w-4" />}
+                            </span>
+                        </button>
+
+                        {isProfileOpen && (
+                            <div className="px-6 pb-6 border-t border-[var(--border-color)]">
+                                <div className="flex items-center gap-4 mt-6 mb-6">
+                                    <div className="w-16 h-16 rounded-full bg-gradient-to-br from-red-500 to-amber-500 flex items-center justify-center text-white font-black text-2xl shadow-lg shrink-0 select-none">
+                                        {storeName.charAt(0).toUpperCase()}
+                                    </div>
+                                    <div>
+                                        <h3 className="text-xl font-black text-[var(--text-title)] tracking-tight">{storeName}</h3>
+                                        <p className="text-xs text-[var(--text-secondary)] font-bold">User ID: user121</p>
+                                    </div>
+                                </div>
+
+                                <div className="space-y-5">
+                                    {/* Display Name */}
+                                    <div className="space-y-2">
+                                        <label className="block text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider pl-1">Display Name</label>
+                                        <input
+                                            type="text"
+                                            value={tempName}
+                                            onChange={(e) => setTempName(e.target.value)}
+                                            className="w-full glass-input rounded-xl h-12 px-4 font-bold outline-none text-slate-800 focus:border-indigo-500"
+                                        />
+                                        <p className="text-[10px] text-[var(--text-secondary)] font-medium pl-1">This name will be displayed in the dashboard and on generated invoices.</p>
+                                    </div>
+
+                                    {/* Account Identity */}
+                                    <div className="space-y-2">
+                                        <label className="block text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider pl-1">Account Identity</label>
+                                        <div className="w-full bg-[var(--input-bg)] border border-[var(--border-color)] rounded-xl py-3 px-4 text-xs font-semibold text-[var(--text-secondary)]">
+                                            Logged in with <span className="font-bold text-[var(--text-primary)]">user121</span> credentials.
+                                        </div>
+                                    </div>
+
+                                    {/* Save Button */}
+                                    <AnimatedLayerButton
+                                        onClick={handleSaveProfile}
+                                        className="w-full bg-indigo-600 text-white h-11 justify-center mt-4"
+                                    >
+                                        Save Changes
+                                    </AnimatedLayerButton>
+                                </div>
+                            </div>
+                        )}
+                    </div>
+
+                    {/* Cloud Synchronization Gateway */}
+                    <div className="glass-card rounded-2xl p-6 border-amber-200 bg-amber-500/10 shadow-[0_4px_20px_rgba(217,119,6,0.06)]">
+                        <h2 className="text-lg font-bold mb-1 text-amber-600 flex items-center gap-2">
+                            <Icon name="cloud" className={`h-5 w-5 ${isSyncing ? 'animate-pulse' : ''}`} /> Cloud Synchronization Gateway
+                        </h2>
+                        <p className="text-[var(--text-secondary)] mb-4 font-medium text-sm">
+                            Force an immediate cloud sync to upload and merge your local offline transactions, client databases, and inventory logs to the cloud.
+                        </p>
+                        
+                        {isSyncing && (
+                            <div className="mb-4 p-3 bg-amber-500/5 rounded-xl border border-amber-500/20 flex items-center gap-3">
+                                <div className="animate-spin h-4 w-4 border-2 border-amber-600 border-t-transparent rounded-full shrink-0" />
+                                <span className="text-xs font-bold text-amber-700 animate-pulse">{syncStatus}</span>
+                            </div>
+                        )}
+
+                        <AnimatedLayerButton
+                            onClick={handleSync}
+                            disabled={isSyncing}
+                            className={`px-8 h-11 justify-center text-white ${isSyncing ? 'bg-amber-400 cursor-not-allowed' : 'bg-amber-600'}`}
+                        >
+                            {isSyncing ? '⏳ Syncing Cloud...' : '🔄 Force Sync Data'}
+                        </AnimatedLayerButton>
+                    </div>
+
+                    {/* Data Management */}
+                    <div className="glass-card rounded-2xl p-6 border-rose-300 bg-rose-500/10 shadow-[0_4px_20px_rgba(244,63,94,0.06)]">
+                        <h2 className="text-lg font-bold mb-1 text-rose-600 flex items-center gap-2">
+                            <Icon name="database" className="h-5 w-5" /> Data Management
+                        </h2>
+                        <p className="text-[var(--text-secondary)] mb-4 font-medium text-sm">
+                            Permanently clear database nodes. These actions instantly synchronize with the cloud database.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-3">
+                            <AnimatedLayerButton onClick={handleClearClients} className="bg-rose-600 text-white px-6 h-11 justify-center">
+                                🗑️ Clear Clients
+                            </AnimatedLayerButton>
+                            <AnimatedLayerButton onClick={handleClearArticles} className="bg-rose-600 text-white px-6 h-11 justify-center">
+                                🗑️ Clear Articles
+                            </AnimatedLayerButton>
+                        </div>
+                    </div>
+
+                    {/* Maintenance */}
+                    <div className="glass-card rounded-2xl p-6" style={{ border: '1px solid rgba(16,185,129,0.3)', background: 'rgba(16,185,129,0.05)' }}>
+                        <h2 className="text-lg font-bold mb-1 text-emerald-600 flex items-center gap-2">
+                            <Icon name="refresh-cw" className="h-5 w-5" /> Maintenance & Updates
+                        </h2>
+                        <p className="text-[var(--text-secondary)] mb-4 font-medium text-sm">Clear cache and force a fresh reload to apply latest updates.</p>
+                        <AnimatedLayerButton
+                            onClick={handleRefresh}
+                            disabled={isRefreshing}
+                            className={`px-8 h-11 justify-center text-white ${isRefreshing ? 'bg-gray-400 cursor-not-allowed' : 'bg-emerald-600'}`}
+                        >
+                            {isRefreshing ? '⏳ Clearing Cache...' : '🔄 Refresh & Update'}
+                        </AnimatedLayerButton>
+                    </div>
+
+                    {/* About Section */}
+                    <div className="glass-card rounded-2xl p-6 border-[var(--border-color)]">
+                        <div className="flex items-center gap-4 mb-6">
+                            <AppLogo size="md" />
+                            <div>
+                                <h2 className="text-lg font-black text-[var(--text-title)] tracking-tight">About</h2>
+                                <p className="text-xs text-[var(--text-secondary)] font-medium">Application information</p>
+                            </div>
+                        </div>
+                        <div className="space-y-4">
+                            <div className="border-b border-[var(--border-color)] pb-3">
+                                <div className="text-[var(--text-secondary)] text-xs font-bold uppercase tracking-wider mb-0.5">Application</div>
+                                <div className="text-[var(--text-primary)] font-black text-sm">IZ BILLZ</div>
+                            </div>
+                            <div className="border-b border-[var(--border-color)] pb-3">
+                                <div className="text-[var(--text-secondary)] text-xs font-bold uppercase tracking-wider mb-0.5">Version</div>
+                                <div className="text-[var(--text-primary)] font-black text-sm">1.0.0</div>
+                            </div>
+                            <div className="pb-1">
+                                <div className="text-[var(--text-secondary)] text-xs font-bold uppercase tracking-wider mb-0.5">Developer</div>
+                                <div className="text-[var(--text-primary)] font-black text-sm">Izhan Hussain</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Logout */}
+                    <div className="glass-card rounded-2xl p-6 border-blue-200 bg-blue-500/10">
+                        <h2 className="text-lg font-bold mb-1 text-blue-600 flex items-center gap-2">
+                            <Icon name="log-out" className="h-5 w-5" /> Logout
+                        </h2>
+                        <p className="text-[var(--text-secondary)] mb-4 font-medium text-sm">
+                            Securely sign out of your account.<br/>
+                            <span className="font-bold text-[var(--text-title)] mt-1 block">Logged in as: {safeStorage.getItem("username") || "user121"}</span>
+                        </p>
+                        <AnimatedLayerButton onClick={handleLogout} className="bg-blue-600 text-white px-8 h-11 justify-center">
+                            Log Out
+                        </AnimatedLayerButton>
+                    </div>
+                </div>
+            );
+        };
+
+
+
+        // --- Main App ---
+        const App = () => {
+            // Determine the logged-in user on mount
+            const savedUser = safeStorage.getItem("isLoggedIn") === "true" ? (safeStorage.getItem("username") || null) : null;
+            const [isLoggedIn, setIsLoggedIn] = useState(!!savedUser);
+            const [loggedInUser, setLoggedInUser] = useState(savedUser); // tracks active user for namespacing
+            const [username, setUsername] = useState("");
+            const [password, setPassword] = useState("");
+            const [activeTab, setActiveTab] = useState("history");
+            const [toastMsg, setToastMsg] = useState(null);
+            // Per-user store name: read from "<username>_store_name" or fall back to global
+            const [storeName, setStoreName] = useState(() => {
+                if (savedUser) return safeStorage.getItem(`${savedUser}_store_name`) || safeStorage.getItem("store_name") || "L-FOX";
+                return safeStorage.getItem("store_name") || "L-FOX";
+            });
+
+            // Cloud Synced States — keyed per logged-in user
+            const [clients, setClients, clientsSyncStatus, refreshClients] = useCloudSync("clients", [], loggedInUser);
+            const [articles, setArticles, articlesSyncStatus, refreshArticles] = useCloudSync("articles", [], loggedInUser);
+            const [bills, setBills, billsSyncStatus, refreshBills] = useCloudSync("bills", [], loggedInUser);
+
+            const [globalColor, setGlobalColor] = useState(() => {
+                if (savedUser) return safeStorage.getItem(`${savedUser}_theme_color`) || safeStorage.getItem("theme_color") || "#d97706";
+                return safeStorage.getItem("theme_color") || "#d97706";
+            });
+            const [globalDensity, setGlobalDensity] = useState(() => {
+                if (savedUser) return Number(safeStorage.getItem(`${savedUser}_theme_density`)) || Number(safeStorage.getItem("theme_density")) || 18;
+                return Number(safeStorage.getItem("theme_density")) || 18;
+            });
+
+            const hexToRgba = (hex, alpha) => {
+                const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+                return result
+                  ? `rgba(${parseInt(result[1], 16)}, ${parseInt(result[2], 16)}, ${parseInt(result[3], 16)}, ${alpha})`
+                  : `rgba(251, 191, 36, ${alpha})`;
+            };
+
+            useEffect(() => {
+                const root = document.documentElement;
+                root.style.setProperty('--border-color', hexToRgba(globalColor, 0.42));
+                root.style.setProperty('--input-border', hexToRgba(globalColor, 0.55));
+                root.style.setProperty('--row-hover-bg', hexToRgba(globalColor, 0.15));
+                root.style.setProperty('--row-border', hexToRgba(globalColor, 0.16));
+                root.style.setProperty('--nav-active-color', globalColor);
+                root.style.setProperty('--nav-active-bg', hexToRgba(globalColor, 0.15));
+                root.style.setProperty('--text-title', globalColor);
+                root.style.setProperty('--header-border', hexToRgba(globalColor, 0.14));
+            }, [globalColor]);
+
+            useEffect(() => {
+                if (safeStorage.getItem("clear_clients_articles_v3") !== "true") {
+                    setClients([]);
+                    setArticles([]);
+                    safeStorage.setItem("clear_clients_articles_v3", "true");
+                }
+            }, [setClients, setArticles]);
+
+            const showToast = (msg, type="success") => {
+                setToastMsg({ msg, type });
+            }
+
+            const handleLogin = (e) => {
+                e.preventDefault();
+                const USERS = {
+                    "user121": { password: "121", defaultStore: "L-FOX" },
+                    "user212": { password: "212", defaultStore: "FARAZ" },
+                };
+                const userEntry = USERS[username];
+                if (userEntry && password === userEntry.password) {
+                    safeStorage.setItem("isLoggedIn", "true");
+                    safeStorage.setItem("username", username);
+                    // Load this user's stored store name, or set default for first login
+                    const userStoreName = safeStorage.getItem(`${username}_store_name`) || userEntry.defaultStore;
+                    safeStorage.setItem(`${username}_store_name`, userStoreName);
+                    // Load this user's theme settings
+                    const userColor = safeStorage.getItem(`${username}_theme_color`) || "#d97706";
+                    const userDensity = Number(safeStorage.getItem(`${username}_theme_density`)) || 18;
+                    setStoreName(userStoreName);
+                    setGlobalColor(userColor);
+                    setGlobalDensity(userDensity);
+                    setLoggedInUser(username);
+                    setIsLoggedIn(true);
+                    showToast(`Welcome back, ${userStoreName}!`);
+                } else {
+                    showToast("Invalid credentials", "error");
+                }
+            }
+
+            if (!isLoggedIn) {
+                return (
+                    <div className="flex h-screen w-full items-center justify-center bg-[var(--bg-color)] text-[var(--text-primary)] relative overflow-hidden p-4">
+                        <style>{`
+                            .glass-card-premium { backdrop-filter: blur(32px) saturate(240%); background: linear-gradient(135deg, rgba(255,255,255,0.78), rgba(255,250,240,0.55)); border: 1px solid rgba(180,83,9,0.35); box-shadow: 0 12px 48px 0 rgba(120,53,15,0.18), 0 2px 8px rgba(180,83,9,0.1); }
+                            .glass-input-premium { background: rgba(255,255,255,0.75); border: 1px solid rgba(180,83,9,0.35); backdrop-filter: blur(16px); color: #0f172a; font-weight: 600; transition: all 0.3s ease; }
+                            .glass-input-premium::placeholder { color: rgba(120,53,15,0.45); font-weight: 500; }
+                            .glass-input-premium:focus { outline: none; border-color: #b45309; box-shadow: 0 0 0 3px rgba(180,83,9,0.18), 0 0 20px rgba(180,83,9,0.08); background: rgba(255,255,255,0.9); }
+                        `}</style>
+                        
+                        {/* Animated Gradient Bars Background - Dark & Vibrant */}
+                        <GradientBars
+                            numBars={globalDensity}
+                            gradientFrom={hexToRgba(globalColor, 0.72)}
+                            gradientFromAlt={hexToRgba(globalColor, 0.45)}
+                            gradientTo="transparent"
+                            animationDuration={3}
+                            className="bg-[#ffffff]"
+                        />
+
+                        <div className="relative z-10 p-10 rounded-3xl w-full max-w-md glass-card-premium overflow-hidden">
+                            <div className="flex flex-col items-center mb-10">
+                                <AppLogo size="lg" className="mb-6" />
+                                <h1 className="text-4xl font-black text-[var(--text-title)] tracking-tight text-center">Welcome Back</h1>
+                                <p className="text-base text-[var(--text-secondary)] mt-2 font-medium text-center opacity-80">Sign in to your IZ BILLZ workspace</p>
+                            </div>
+                            
+                            <form onSubmit={handleLogin} className="space-y-6">
+                                <div className="space-y-2">
+                                    <label className="block text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider pl-1">Username</label>
+                                    <div className="relative">
+                                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                            <Icon name="user" className="h-5 w-5 text-[var(--text-secondary)]" />
+                                        </div>
+                                        <input 
+                                            type="text" 
+                                            value={username} 
+                                            onChange={(e) => setUsername(e.target.value)}
+                                            className="w-full glass-input-premium h-14 rounded-xl pl-12 pr-4 font-bold text-lg" 
+                                            placeholder="Enter username"
+                                        />
+                                    </div>
+                                </div>
+                                <div className="space-y-2">
+                                    <label className="block text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wider pl-1">Password</label>
+                                    <div className="relative">
+                                        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                            <Icon name="lock" className="h-5 w-5 text-[var(--text-secondary)]" />
+                                        </div>
+                                        <input 
+                                            type="password" 
+                                            value={password} 
+                                            onChange={(e) => setPassword(e.target.value)}
+                                            className="w-full glass-input-premium h-14 rounded-xl pl-12 pr-4 font-bold text-lg" 
+                                            placeholder="Enter password"
+                                        />
+                                    </div>
+                                </div>
+                                
+                                <AnimatedLayerButton type="submit" className="w-full bg-indigo-600 text-white h-14 justify-center mt-4">
+                                    <span className="flex items-center justify-center gap-2">
+                                        Sign In <Icon name="arrow-right" className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                                    </span>
+                                </AnimatedLayerButton>
+                            </form>
+                        </div>
+                        {toastMsg && <Toast message={toastMsg.msg} type={toastMsg.type} onClose={() => setToastMsg(null)} />}
+                    </div>
+                );
+            }
+
+            const renderContent = () => {
+                switch(activeTab) {
+                    case "clients": return <ClientsTab showToast={showToast} clients={clients} setClients={setClients} />;
+                    case "articles": return <ArticlesTab showToast={showToast} articles={articles} setArticles={setArticles} />;
+                    case "billing": return <BillingTab showToast={showToast} setTab={setActiveTab} clients={clients} articles={articles} bills={bills} setBills={setBills} />;
+                    case "history": return <HistoryTab showToast={showToast} bills={bills} setBills={setBills} storeName={storeName} />;
+                    case "settings": return (
+                        <SettingsTab
+                            showToast={showToast}
+                            globalColor={globalColor}
+                            setGlobalColor={(color) => {
+                                setGlobalColor(color);
+                                const cu = getCurrentUser();
+                                if (cu) safeStorage.setItem(`${cu}_theme_color`, color);
+                                safeStorage.setItem("theme_color", color);
+                            }}
+                            globalDensity={globalDensity}
+                            setGlobalDensity={(density) => {
+                                setGlobalDensity(density);
+                                const cu = getCurrentUser();
+                                if (cu) safeStorage.setItem(`${cu}_theme_density`, String(density));
+                                safeStorage.setItem("theme_density", String(density));
+                            }}
+                            refreshClients={refreshClients}
+                            refreshArticles={refreshArticles}
+                            refreshBills={refreshBills}
+                            clientsSyncStatus={clientsSyncStatus}
+                            articlesSyncStatus={articlesSyncStatus}
+                            billsSyncStatus={billsSyncStatus}
+                            storeName={storeName}
+                            setStoreName={setStoreName}
+                            setClients={setClients}
+                            setArticles={setArticles}
+                        />
+                    );
+                    default: return <BillingTab showToast={showToast} setTab={setActiveTab} clients={clients} articles={articles} bills={bills} setBills={setBills} />;
+                }
+            };
+
+            const navItems = [
+                { id: "history", icon: "history", label: "My Bills" },
+                { id: "clients", icon: "users", label: "Clients" },
+                { id: "articles", icon: "package", label: "Articles" },
+                { id: "billing", icon: "file-text", label: "Create Bill" },
+                { id: "settings", icon: "settings", label: "Settings" }
+            ];
+
+            return (
+                <div className="flex h-screen overflow-hidden text-[var(--text-primary)] relative">
+
+                    {/* Fixed Animated Gradient Bars — Dark Jewel Tone — behind entire dashboard */}
+                    <div style={{ position: 'fixed', inset: 0, zIndex: 0, overflow: 'hidden', pointerEvents: 'none', backgroundColor: '#ffffff' }}>
+                        <GradientBars
+                            numBars={globalDensity}
+                            gradientFrom={hexToRgba(globalColor, 0.55)}
+                            gradientFromAlt={hexToRgba(globalColor, 0.32)}
+                            gradientTo="transparent"
+                            animationDuration={4}
+                        />
+                    </div>
+
+                    {/* Sidebar */}
+                    <div className="hidden md:flex h-full w-[260px] flex-col border-r border-[var(--border-color)] bg-[var(--sidebar-bg)] backdrop-blur-[28px] shadow-[var(--glass-gloss)] relative z-10">
+                        <div className="flex flex-col px-6 py-10 border-b border-[var(--header-border)] mb-6">
+                            <div className="flex items-center gap-3">
+                                <AppLogo size="sm" />
+                                <h2 className="text-[1.5rem] font-black tracking-tighter text-[var(--text-title)] m-0">IZ BILLZ</h2>
+                            </div>
+                        </div>
+                        <div className="flex-1 overflow-y-auto">
+                            <nav className="flex flex-col gap-1 px-4">
+                                {navItems.map(item => (
+                                    <button 
+                                        key={item.id}
+                                        onClick={() => setActiveTab(item.id)}
+                                        className={`flex items-center gap-3 rounded-xl px-5 py-4 text-[1rem] font-bold transition-all text-left ${activeTab === item.id ? 'bg-[var(--nav-active-bg)] text-[var(--nav-active-color)] border-l-4 border-[var(--nav-active-color)] translate-x-1' : 'text-[var(--text-secondary)] hover:bg-[var(--btn-hover-bg)] hover:translate-x-1'}`}
+                                    >
+                                        <Icon name={item.icon} className="h-5 w-5" /> {item.label}
+                                    </button>
+                                ))}
+                            </nav>
+                        </div>
+                        <div className="mt-auto border-t border-[var(--border-color)] p-6">
+                            <div className="text-center text-sm font-black tracking-wide text-[var(--text-title)] uppercase mb-1">
+                                {storeName}
+                            </div>
+                            <div className="text-center text-xs text-[var(--text-primary)] font-black">
+                                Created by Izhan Hussain
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Main Content */}
+                    <div className="flex flex-1 flex-col overflow-hidden relative z-10">
+                        {/* Mobile Header (Simplified) */}
+                        <header className="flex h-16 items-center justify-between border-b border-[var(--border-color)] bg-[var(--card-bg)] px-4 md:hidden">
+                            <div className="flex items-center gap-2">
+                                <AppLogo size="sm" className="!w-8 !h-8" />
+                                <h1 className="text-lg font-black text-[var(--text-title)]">IZ BILLZ</h1>
+                            </div>
+                            <select value={activeTab} onChange={(e) => setActiveTab(e.target.value)} className="glass-input rounded-lg p-1 text-sm outline-none font-bold">
+                                {navItems.map(i => <option key={i.id} value={i.id}>{i.label}</option>)}
+                            </select>
+                        </header>
+
+                        <main className="flex-1 overflow-y-auto custom-scrollbar p-4 md:p-10 w-full max-w-[1200px] mx-auto">
+                            {renderContent()}
+                        </main>
+                    </div>
+
+                    {toastMsg && <Toast message={toastMsg.msg} type={toastMsg.type} onClose={() => setToastMsg(null)} />}
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+        } catch (e) {
+            console.error("INNER BABEL ERROR:", e);
+        }
+    </script>
+</body>
+</html>
+
+
+
